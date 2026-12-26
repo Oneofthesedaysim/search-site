@@ -1,0 +1,8 @@
+*.bak
+*.bak_*
+*.bak-*
+*.bak[0-9]*
+.last_run
+.last_count
+update.log
+.last_hash

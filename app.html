@@ -1,0 +1,1230 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CMO / Head of Marketing · Поиск в цифрах</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;430;500;600&family=Geist+Mono:wght@400;500&family=Inter+Tight:wght@400;450;500;600&family=Inter:wght@400;500;600&family=Onest:wght@400;500;600&family=Golos+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+ --paper:#F1F1EF;--raised:#F8F8F6;--ink:#191919;--ink2:#4F4E4B;--ink3:#6B6A66;--red:#D6001C;--rule:#CFCDC8;--band:#191919;
+ /* имена, которые ждёт рисовальщик пути вакансий */
+ --bg:var(--paper);--card:var(--paper);--fg:var(--ink);--mut:var(--ink3);--line:var(--rule);--drop:#c9c7c2;
+ --n-gray:#9b9a97;--n-brown:#9f6b53;--n-orange:#d9730d;--n-yellow:#cb912f;--n-green:#448361;--n-blue:#337ea9;--n-purple:#9065b0;--n-pink:#c14c8a;--n-red:#d44c47;
+ --st-otkaz:color-mix(in srgb,var(--n-gray) 70%,var(--ink));
+ --mx:clamp(20px,4vw,64px);
+ --fd:"Inter Tight",system-ui,sans-serif;--ft:Inter,system-ui,sans-serif;--wd:450;--trk:0em;
+}
+*{box-sizing:border-box}
+html{background:var(--paper)}
+body{font-kerning:normal;font-optical-sizing:auto;margin:0;color:var(--ink);font:400 16px/1.55 var(--ft);font-feature-settings:"ss01";-webkit-font-smoothing:antialiased}
+.mono,small.mono{font-family:"Geist Mono",ui-monospace,monospace}
+.band{position:sticky;top:0;z-index:20;height:40px;background:var(--band);color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 var(--mx);font:500 12px/1 var(--ft)}
+.band nav{display:flex;gap:6px}
+.band nav a{color:#fff;text-decoration:none;width:22px;height:22px;border-radius:0;display:grid;place-items:center;font:500 11px "Geist Mono"}
+.band nav a.on{background:#fff;color:var(--ink)}
+.wrap{max-width:1440px;margin:0 auto;padding:0 var(--mx)}
+.mast{display:flex;justify-content:space-between;align-items:baseline;padding:28px 0 18px;border-bottom:1px solid var(--rule)}
+.mast b{font-weight:500;font-size:18px;letter-spacing:-.01em}.mast span{font-weight:430;font-size:18px}
+.mast em{font:500 13px var(--ft);color:var(--ink);font-style:normal}.band .bandU{margin-left:auto;margin-right:28px;font:500 11px "Geist Mono";letter-spacing:.12em;color:#fff;opacity:.8}
+.intro{padding:72px 0 40px;display:grid;grid-template-columns:repeat(12,1fr);gap:24px}
+.intro h1{grid-column:1/10;margin:0;font-family:var(--fd);font-weight:var(--wd);font-size:clamp(40px,4.4vw,64px);line-height:1.02;letter-spacing:calc(var(--trk) - .01em)}
+.intro p{grid-column:1/8;margin:24px 0 0;font-size:18px;line-height:1.45;color:var(--ink)}
+.intro ol{grid-column:8/13;align-self:end;margin:0;padding:0;list-style:none;border-top:1px solid var(--ink)}
+.intro li{border-bottom:1px solid var(--rule);padding:10px 0;display:flex;gap:14px;font-size:14px}
+.intro li a{color:var(--ink);text-decoration:none}.intro li a:hover{text-decoration:underline}
+.intro li i{font:500 11px/20px "Geist Mono";color:var(--ink3);font-style:normal;width:22px}
+section.sp{border-top:1px solid var(--ink);padding:96px 0 64px;scroll-margin-top:40px}
+.eyebrow{font:500 11px "Geist Mono";letter-spacing:.12em;text-transform:uppercase;color:var(--ink);margin:0 0 20px}
+.eyebrow b{color:var(--ink);font-weight:500}
+h2{margin:0;font-family:var(--fd);font-weight:var(--wd);font-size:clamp(28px,2.6vw,38px);line-height:1.1;letter-spacing:var(--trk);text-wrap:balance}
+h2.wide{max-width:24ch}
+.rule-note{margin:14px 0 0;font:400 11.5px/1.5 "Geist Mono";color:var(--ink3);max-width:60ch}
+.rule-note:before{content:"Как считается: ";color:var(--ink2);font-weight:500}
+.lede{font-size:18px;line-height:1.45;margin:24px 0 0;max-width:42ch;text-wrap:pretty}
+.body{font-size:15px;line-height:1.55;color:var(--ink2);max-width:46ch;margin:16px 0 0}
+.grid{display:grid;grid-template-columns:repeat(12,1fr);column-gap:24px}
+.L{grid-column:1/6}.R{grid-column:6/13;border-left:1px solid var(--rule);padding-left:24px}
+.L5{grid-column:1/5}.R8{grid-column:5/13;border-left:1px solid var(--rule);padding-left:24px}
+.full{grid-column:1/13}
+.seg{display:inline-flex;border:1px solid var(--ink);margin:0}
+.seg button{all:unset;cursor:pointer;height:32px;padding:0 14px;font:500 13px/32px var(--ft);border-right:1px solid var(--ink)}
+.seg button:last-child{border-right:0}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.seg button:focus-visible{outline:2px solid var(--n-blue);outline-offset:2px}
+figure{margin:0}
+.cap{border-top:1px solid var(--rule);margin-top:24px;padding-top:12px;display:grid;grid-template-columns:auto 1fr;column-gap:16px}
+.cap .n{font:500 11px "Geist Mono";color:var(--ink3);letter-spacing:.12em}
+.cap p{margin:0;font:500 13px/1.45 var(--ft);color:var(--ink2)}
+.cap .src{grid-column:2;font:400 11px "Geist Mono";color:var(--ink3);margin-top:4px}
+/* путь вакансий */
+.flow{margin-top:56px}
+.flowbox svg{display:block;width:100%;height:auto;overflow:visible}
+.flowbox text{fill:var(--ink);font-family:var(--ft)}
+.flowbox text.m,.flowbox tspan.m{fill:var(--ink3)}
+.halo{paint-order:stroke;stroke:var(--paper);stroke-width:4px;stroke-linejoin:round}
+.flowbox .fx{cursor:pointer;transition:opacity .15s}
+.flowbox.dim .fx:not(.on){opacity:.13}
+.flowbox.dim text{opacity:.55}
+.flowbox.dim #selTag text{opacity:1}
+.flowbox.lock .fx.on{opacity:1}
+.fbar{display:flex;align-items:center;gap:16px;min-height:34px;margin:18px 0 0;font:500 13px var(--ft);color:var(--ink2)}
+.fbar b{color:var(--ink);font-weight:500}
+.fbar button{all:unset;cursor:pointer;font:500 12px "Geist Mono";border:1px solid var(--ink);padding:5px 10px;color:var(--ink)}
+.fbar button:hover{background:var(--ink);color:var(--paper)}
+.hint{font:400 12px "Geist Mono";color:var(--ink3)}
+/* матрица */
+.mx{margin-top:22px}
+.grp{display:grid;grid-template-columns:150px 1fr 56px;gap:16px;align-items:start;padding:10px 0;border-top:1px solid var(--rule)}
+.grp:first-child{border-top:1px solid var(--ink)}
+.grp .gl{font:500 13px/18px var(--ft);cursor:default}
+.grp .gn{font:500 13px/18px "Geist Mono";text-align:right;color:var(--ink)}
+.grp .gn small{color:var(--ink3);font-weight:400}
+.sq{display:flex;flex-wrap:wrap;gap:3px;padding-top:2px}
+.sq i{width:12px;height:12px;display:block;cursor:pointer;transition:opacity .15s}
+.sq i:hover{outline:1.5px solid var(--ink);outline-offset:1px}
+.mx.f .sq i:not(.hit){opacity:.12}
+.grp.hl .gl{text-decoration:underline;text-underline-offset:3px}
+.key{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:20px;font:400 13px var(--ft);color:var(--ink2)}
+.key span{display:inline-flex;align-items:center;gap:6px}.key i{width:12px;height:12px;display:inline-block;box-sizing:border-box}
+/* карта */
+.qm svg{display:block;width:100%;height:auto;max-width:670px}
+.qm .cell{fill:transparent;cursor:pointer}
+.qm .cell:hover,.qm .cell.on{fill:color-mix(in srgb,var(--ink) 6%,transparent)}
+.qm .u{cursor:pointer}
+.qm text{font-family:var(--ft)}
+.list{margin-top:22px;border-top:1px solid var(--ink)}
+.list .h{display:flex;justify-content:space-between;align-items:baseline;padding:10px 0 8px;font:500 13px var(--ft)}
+.list .h span{font:400 11px "Geist Mono";color:var(--ink3)}
+.list table{width:100%;border-collapse:collapse;font-size:13px}
+.list td{border-top:1px solid var(--rule);padding:7px 8px 7px 0;vertical-align:top}
+.list td:first-child{width:18px}.list td:last-child{text-align:right;font-family:"Geist Mono";font-size:12px;color:var(--ink2);white-space:nowrap}
+.list a{color:var(--ink);text-decoration:none}.list a{transition:color .2s ease}@media(hover:hover){.list a:hover{color:var(--red);text-decoration:none}}@media(hover:none){.list a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em}}
+#m1List{height:560px;overflow:auto}
+.ctl{margin-top:28px;display:flex;flex-wrap:wrap;gap:12px}
+.L5{display:flex;flex-direction:column}.L5>.ctl{margin-top:auto;padding-top:32px}
+h2.h3l{min-height:calc(1.1em * 3)}
+.lede.fix{min-height:calc(18px*1.45*4);margin-top:22px}
+.list table{table-layout:fixed}.list td:first-child{width:18px}.list td:last-child{width:112px}
+.zt{table-layout:fixed}.zt col.c1{width:34%}.zt col.c2{width:70px}.zt col.c4{width:76px}
+.stack{display:grid}.stack>*{grid-area:1/1;min-width:0}.stack>.off{visibility:hidden;pointer-events:none}
+#m1Seg button{min-width:120px;text-align:center}
+.list .e{padding:12px 0;color:var(--ink3);font-size:13px}
+.dot{width:10px;height:10px;display:inline-block;margin-top:4px}
+/* зоны строками */
+.zt{width:100%;border-collapse:collapse;margin-top:8px}
+.zt th{font:500 11px "Geist Mono";letter-spacing:.12em;text-transform:uppercase;color:var(--ink3);text-align:left;padding:0 12px 10px 0;border-bottom:1px solid var(--ink)}
+.zt th.r,.zt td.r{text-align:right}
+.zt tr.z td{border-top:1px solid var(--rule);padding:14px 12px 14px 0;vertical-align:top;cursor:pointer}
+.zt tr.z:hover td{background:color-mix(in srgb,var(--ink) 4%,transparent)}
+.zt .zn{font:500 13px/1.3 var(--ft)}
+.zt .zd{font:400 13px/1.4 var(--ft);color:var(--ink2);margin-top:4px;max-width:34ch}
+.zt .num{font:var(--wd) 28px/1 var(--fd);letter-spacing:var(--trk)}
+.zt .pc{font:400 11px "Geist Mono";color:var(--ink3)}
+.zt tr.open td{background:color-mix(in srgb,var(--ink) 4%,transparent)}
+.zt tr.det td{padding:0 0 18px;border:0}
+.zt tr.det .list{margin-top:0}
+.zt .sq{max-width:330px}
+.zt .pc{white-space:nowrap}
+/* заголовки-выводы */
+.ins{counter-reset:i}
+.ins>li{list-style:none;border-top:1px solid var(--rule);padding:22px 0;display:grid;grid-template-columns:60px 1fr;column-gap:24px}
+.ins>li:first-child{border-top:1px solid var(--ink)}
+.ins>li:before{counter-increment:i;content:"0" counter(i);font:500 11px/30px "Geist Mono";color:var(--ink3)}
+.spec{border-top:1px solid var(--ink);padding:18px 0 22px}.spec .sx{font-family:var(--fd);font-weight:var(--wd);font-size:38px;line-height:1.1;letter-spacing:var(--trk)}.spec .sy{font-size:18px;margin-top:10px;color:var(--ink2)}
+.scale{width:100%;border-collapse:collapse;font-size:13px;margin-top:4px}.scale th{font:500 11px "Geist Mono";letter-spacing:.12em;text-transform:uppercase;color:var(--ink3);text-align:left;padding:8px 10px 8px 0;border-bottom:1px solid var(--ink)}.scale td{border-top:1px solid var(--rule);padding:8px 10px 8px 0;vertical-align:top}.scale td:nth-child(2),.scale td:nth-child(3){font-family:"Geist Mono";font-size:13px;white-space:nowrap}.scale td:nth-child(3){color:var(--ink)}.scale td:nth-child(4){color:var(--ink2)}
+.plan td:first-child{font:500 11px "Geist Mono";color:var(--ink3);width:28px}.plan td:nth-child(2){font-family:var(--ft);font-size:14px;font-weight:500;white-space:normal}.plan td:nth-child(3){font-family:var(--ft);font-size:13px;white-space:normal;color:var(--ink2)}
+.ins ul.alt{margin:10px 0 0;padding:0;list-style:none}.ins ul.alt li{display:block;border:0;padding:3px 0 3px 18px;font:400 16px/1.35 var(--ft);color:var(--ink2);position:relative}.ins ul.alt li:before{content:"или";position:absolute;left:-16px;width:28px;text-align:right;font:400 10px/20px "Geist Mono";color:var(--ink3);counter-increment:none}
+.ins h3{margin:0;font-family:var(--fd);font-weight:var(--wd);font-size:24px;line-height:1.15;letter-spacing:var(--trk);max-width:32ch;text-wrap:balance}
+.ins .where{font:500 11px "Geist Mono";text-transform:uppercase;letter-spacing:.12em;color:var(--ink3);margin-top:10px}
+.ins .rule-note{grid-column:2}
+.ins ol{padding:0;margin:0}
+.var{font:500 11px "Geist Mono";letter-spacing:.12em;text-transform:uppercase;display:inline-block;border:1px solid var(--ink);padding:4px 8px;margin-bottom:22px}
+.hero{padding:72px 0 56px}
+.hero h1{margin:0;font-family:var(--fd);font-weight:var(--wd);font-size:clamp(40px,4.4vw,64px);line-height:1.04;letter-spacing:-.01em;max-width:20ch;text-wrap:balance}
+.hero .lede{max-width:56ch}
+.kpi{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--ink);border-bottom:1px solid var(--rule);margin-top:48px}
+.kpi>div{padding:20px 24px 22px 0;border-right:1px solid var(--rule)}.kpi>div+div{padding-left:24px}.kpi>div:last-child{border-right:0}
+.kpi b{display:block;font:var(--wd) clamp(40px,4vw,60px)/1 var(--fd)}.kpi span{display:block;font:500 13px var(--ft);margin-top:12px}.kpi em{display:block;font:400 11px "Geist Mono";color:var(--ink3);font-style:normal;margin-top:4px}
+.kpi2{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--ink);margin-top:28px}.kpi2.k4{grid-template-columns:repeat(4,1fr);margin:40px 0 16px}
+.kpi2>div{padding:14px 12px 4px 0}.kpi2 b{display:block;font:var(--wd) 36px/1 var(--fd)}.kpi2 span{display:block;font:400 13px/1.35 var(--ft);color:var(--ink2);margin-top:8px}
+.bars{border-top:1px solid var(--ink)}.br{display:grid;grid-template-columns:200px 1fr 44px 44px;gap:14px;align-items:center;padding:9px 0;border-bottom:1px solid var(--rule)}
+.br span{font:500 13px var(--ft)}.br>div{height:14px}.br i{display:block;height:14px}.br b{font:500 13px var(--ft);text-align:right}.br small{font:400 11px "Geist Mono";color:var(--ink3)}
+.srcmore{all:unset;cursor:pointer;display:block;margin-top:12px;padding:8px 0;font:500 11px/1.4 "Geist Mono";letter-spacing:.12em;text-transform:uppercase;color:var(--ink);border-bottom:1px solid var(--ink)}.srcmore:focus-visible{outline:2px solid var(--n-blue);outline-offset:2px}#srcs tr[hidden]{display:none}
+.scale.st td:nth-child(2){font-family:var(--ft);font-size:13px;color:var(--ink3);white-space:normal}.scale.st td:nth-child(n+3){font-family:"Geist Mono";text-align:right;font-variant-numeric:tabular-nums;width:72px}.scale.st th:nth-child(n+3){text-align:right}.scale.st td:nth-child(5){color:var(--ink3)}.scale.st small{color:var(--ink3)}
+.tlr{cursor:pointer}.mu{cursor:pointer}
+.g2{margin-top:64px}.g2 .kpi2.k4{margin-top:0}
+.list:empty{border-top:0}
+
+.br b{font-variant-numeric:tabular-nums}.br small{text-align:right;font-variant-numeric:tabular-nums}
+.band nav a{position:relative}
+.band nav a[data-t]:hover::after{content:attr(data-t);position:absolute;top:30px;left:50%;transform:translateX(-50%);white-space:nowrap;background:var(--band);color:#fff;font:400 11px/1 "Geist Mono";letter-spacing:.02em;padding:7px 9px;pointer-events:none;z-index:30}
+.band nav a[data-t]:last-child:hover::after,.band nav a[data-t]:nth-last-child(2):hover::after,.band nav a[data-t]:nth-last-child(3):hover::after{left:auto;right:0;transform:none}
+
+.br:last-child{border-bottom:0}
+/* типографика */
+h1,h2,.lede,figcaption p{hanging-punctuation:first}
+.key,.key span,svg text,td,th,.br span,.grp,.seg button{hanging-punctuation:none}
+p,li,figcaption,.zd{text-wrap:pretty}
+h1,h2,h3{text-wrap:balance}
+
+/* мобильная вёрстка 20.12 */
+@media (max-width:899.98px){
+.kpi>div,.kpi>div+div{padding:20px 16px 22px 0;border-right:0;border-left:0}
+.kpi>div:nth-child(2n){padding-left:16px;border-left:1px solid var(--rule)}
+.kpi>div:nth-child(n+3){border-top:1px solid var(--rule)}
+#m1List{height:auto;max-height:none;overflow:visible}#m1List.m1m{grid-column:1/13;margin-top:24px}
+#s3 .stack{min-height:0!important}#s3 .stack>.off{display:none}
+section.sp,section.hero{scroll-margin-top:56px}
+.bars .br,#stops .br{grid-template-columns:118px 1fr 30px 34px;gap:10px}
+}
+.flowbox .leg{display:flex;flex-wrap:wrap;gap:6px 18px}
+.flowbox .leg u{text-decoration:none;display:inline-flex;align-items:center;gap:6px;font:400 13px var(--ft);color:var(--ink2)}
+.flowbox .leg u::before{content:"";width:12px;height:12px;background:var(--c);flex:none}
+
+#tip{position:fixed;z-index:50;pointer-events:none;background:var(--raised);border:1px solid var(--ink);padding:9px 12px;font:500 12px/1.4 var(--ft);max-width:300px;display:none}
+#tip b{display:block;font:500 20px/1.1 var(--fd);letter-spacing:var(--trk);margin-bottom:3px}
+#tip span{display:block;color:var(--ink2);font-weight:400}
+footer{border-top:1px solid var(--ink);padding:40px 0 80px;font-size:15px;color:var(--ink2)}
+footer h3{font-family:var(--fd);font-weight:var(--wd);font-size:28px;letter-spacing:var(--trk);color:var(--ink);margin:0 0 10px}
+@media (max-width:900px){.kpi,.kpi2.k4{grid-template-columns:1fr 1fr}.br{grid-template-columns:120px 1fr 70px}.L,.R,.L5,.R8,.intro h1,.intro p,.intro ol{grid-column:1/13}.R,.R8{border-left:0;padding-left:0;margin-top:40px}.grp{grid-template-columns:110px 1fr 40px}.zt .sq{max-width:180px}}
+.band{display:block;padding:0}.bandIn{max-width:1440px;margin:0 auto;padding:0 var(--mx);height:40px;display:flex;align-items:center}.bandIn nav{order:0;margin-left:-6px}.bandIn #bandT{order:1;margin-left:auto;margin-right:24px;white-space:nowrap}.band .bandIn .bandU{order:2;margin:0;white-space:nowrap}@media (max-width:640px){.bandIn nav{display:none}.bandIn #bandT{display:none}.band .bandIn .bandU{margin:0}}
+#m3ctl{margin:0 0 20px;padding:0}#s3 .L5 .list{margin-top:28px}
+.flowbox.mob ~ .leg,.flowbox.mob .leg{display:none}
+@media (max-width:640px){
+.hero{padding:36px 0 28px}.hero .kpi{display:none}.mast{padding:20px 0 14px}
+#s1{padding-top:32px}#s1 .grid>figure.flow{order:2;margin-top:24px}#s1 .grid>.R{order:3}
+.zt colgroup{display:none}.zt thead tr,.zt tr.z{display:grid;grid-template-columns:1fr 52px 76px;column-gap:12px}
+.zt thead th:nth-child(3){display:none}.zt thead th{padding-bottom:8px;border-bottom:0}.zt thead tr{border-bottom:1px solid var(--ink)}
+.zt tr.z{grid-template-areas:"n v r" "d s s";border-top:1px solid var(--rule);padding:12px 0 14px}
+.zt tr.z td{border:0;padding:0}.zt tr.z td:first-child{display:contents}
+.zt tr.z .zn{grid-area:n;align-self:start}.zt tr.z .zd{grid-area:d;max-width:none;margin-top:6px}
+.zt tr.z td:nth-child(2){grid-area:v}.zt tr.z td:nth-child(3){grid-area:s;margin-top:8px}.zt tr.z td:nth-child(4){grid-area:r}
+.zt tr.z.open{background:color-mix(in srgb,var(--ink) 4%,transparent)}.zt tr.z.open td{background:none}.zt tr.z .num{font-size:24px}.zt .sq{max-width:none}
+.zt tbody{display:block}.zt thead{display:block}
+.kpi2.k4{grid-template-columns:repeat(4,1fr)}.kpi2.k4>div{padding:14px 8px 4px 0}.kpi2.k4 b{font-size:28px}.kpi2.k4 span{font-size:12px;margin-top:6px}
+}
+.mast .kick{display:block;font:500 11px "Geist Mono";letter-spacing:.12em;text-transform:uppercase;color:var(--ink3);margin-bottom:6px}
+.mast .kick{font:var(--wd) 26px/1.1 var(--fd);letter-spacing:-.01em;text-transform:none;color:var(--ink);margin-bottom:6px}.mast b{font-weight:500;color:var(--ink2)}
+@media (max-width:640px){.mast .kick{font-size:22px}.mast b{font-size:16px}}
+@media (max-width:640px){#s1 #h1{display:none}#s1 .grid>figure.flow{margin-top:4px}}
+[data-u]{cursor:pointer}.flowbox [data-u]{cursor:auto}
+.lede,.body,.zt .zd,.ins ul.alt li,.key,.list td,.list .e{letter-spacing:.01em}.lede{max-width:43ch}.hero .lede{max-width:58ch}.body{max-width:47ch}
+/* правая колонка начинается вровень с вертикальной линией */
+.R>:first-child,.R8>:first-child,#srcs>.kpi2.k4:first-child{margin-top:0}
+.eya{color:inherit;text-decoration:none;margin-left:.9em;transition:color .2s ease}
+@media(hover:hover){.eya:hover{color:var(--red)}}
+/* блок 12 «Сайт» */
+#s11 .L5{display:flex;flex-direction:column}
+.k3{grid-template-columns:repeat(3,1fr)!important}
+.sdays{display:grid;column-gap:0;margin-top:0;border-bottom:1px solid var(--rule)}
+.sd{display:flex;flex-direction:column;align-items:center;min-width:0}
+.sd .sb{width:100%;display:flex;align-items:flex-end;justify-content:center;gap:2px}
+.sd .bw{width:min(16px,28%);height:100%;display:flex;align-items:flex-end}
+.sd .bw i{position:relative;display:block;width:100%}
+.sd .bw em{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);padding-bottom:4px;font:500 11px/1 "Geist Mono";font-style:normal;color:var(--ink);font-variant-numeric:tabular-nums}
+.sd .bw .o{background:var(--drop)}.sd .bw .m{background:var(--ink3)}.sd .bw .a{background:var(--ink)}
+.sd span{font:500 11px "Geist Mono";color:var(--ink);margin-top:8px;letter-spacing:0}
+.sd small{font:500 11px "Geist Mono";color:var(--ink3);margin:0 0 8px}
+.sd.no span,.sd.no small{color:var(--rule)}
+.sd.tdy small{color:var(--ink2)}
+.skey{display:flex;gap:8px 24px;flex-wrap:wrap;align-items:center;font:400 13px/1.35 var(--ft);color:var(--ink2);margin:16px 0 0}
+.skey span{display:inline-flex;align-items:center;gap:7px}.skey b{font-weight:500;color:var(--ink)}
+.skey i{display:block;width:16px;height:4px;flex:none}.skey .o{background:var(--drop)}.skey .m{background:var(--ink3)}.skey .a{background:var(--ink)}
+.skey em{font:400 13px/1.35 var(--ft);font-style:normal;color:var(--ink3);flex-basis:100%}
+.sh{font:500 11px "Geist Mono";color:var(--ink3);margin:0 0 8px;text-transform:uppercase;letter-spacing:.12em}
+#siteSrc{margin-top:32px}
+.sclk{font:400 13px/1.4 var(--ft);color:var(--ink2);margin:16px 0 0}.sclk b{font-weight:500;color:var(--ink)}.sclk.sopen{margin-top:8px;color:var(--ink3)}
+.supd{font:400 11px "Geist Mono";color:var(--ink3);margin-top:8px}
+
+.sd.tdy small{color:var(--ink2)}
+@media (max-width:900px){.sd small{font-size:10px;letter-spacing:-.03em}.sd:not(.tdy) small{display:none}.sd.tdy small{margin:2px 0 10px}.sd span{font-size:10px;letter-spacing:-.03em}.sd .bw{width:min(14px,28%)}#siteSrc{margin-top:24px}}
+[data-u],.sq i,.tlr,.spr,.mu,.u{cursor:default!important}
+</style>
+</head>
+<body>
+<div class="band"><div class="bandIn"><span id="bandT">CMO / 2026</span><span class="bandU" id="bandU"></span><nav id="pager"><a href="#s1">01</a><a href="#s2">02</a><a href="#s3">03</a><a href="#s4">04</a><a href="#s5">05</a><a href="#s6">06</a><a href="#s7">07</a><a href="#sSP">08</a><a href="#s8">09</a><a href="#s9">10</a><a href="#s10">11</a><a href="#s11">12</a></nav></div></div>
+<div class="wrap">
+ <div class="mast"><div><span class="kick">CMO / Head of Marketing</span><b>Поиск в цифрах</b></div><em id="mastMeta"></em></div>
+
+ <section class="hero" id="s0">
+  <p class="eyebrow" id="issue"></p>
+  <h1 id="h0"></h1>
+  <p class="lede" id="l0"></p>
+  <div class="kpi" id="kpi"></div>
+ </section>
+
+ <!-- 01 путь -->
+ <section class="sp" id="s1">
+  <div class="grid">
+   <div class="L"><p class="eyebrow"><b>01</b> — Путь вакансий</p><h2 id="h1"></h2></div>
+   <div class="R"><p class="lede" style="margin-top:0" id="l1"></p><p class="body" id="b1"></p></div>
+   <figure class="full flow"><div class="flowbox" id="flow"></div>
+    <div class="fbar" id="fbar"></div>
+    <figcaption class="cap"><span class="n">РИС. 1</span><p>Путь всех найденных вакансий: площадки, отбор, решения, ответы. Толщина ленты — число вакансий.</p><span class="src" id="src1"></span></figcaption>
+   </figure>
+  </div>
+ </section>
+
+ <!-- 02 матрица -->
+ <section class="sp" id="s2">
+  <div class="grid">
+   <div class="L5"><p class="eyebrow"><b>02</b> — Каждая вакансия</p><h2 id="h2" class="h3l"></h2>
+    <p class="lede fix" id="l2"></p>
+    <div class="ctl"><div class="seg" id="mxSeg"></div></div>
+   </div>
+   <figure class="R8"><div class="mx" id="mx"></div><div class="key" id="mxKey"></div>
+    <figcaption class="cap"><span class="n">РИС. 2</span><p>Отобранные вакансии: квадрат — вакансия, цвет — статус.</p><span class="src">Источник: личный учёт</span></figcaption>
+   </figure>
+  </div>
+ </section>
+
+ <!-- 03 карта решений: два вида -->
+ <section class="sp" id="s3">
+  <div class="grid">
+   <div class="L5"><p class="eyebrow"><b>03</b> — Мои решения</p><h2 id="h3"></h2>
+    <p class="lede fix" id="m3lede"></p>
+    <div class="list" id="m1List"></div>
+   </div>
+   <figure class="R8 qm"><div class="ctl" id="m3ctl"><div class="seg" id="mvSeg"><button type="button" aria-pressed="true" data-v="0">Сетка</button><button type="button" aria-pressed="false" data-v="1">Строки</button></div><div class="seg" id="m1Seg"></div></div><div class="stack"><div id="m1wrap"><div id="m1"></div><div class="key" id="m1Key"></div></div><div id="ztwrap"><table class="zt" id="zt"></table></div></div>
+    <figcaption class="cap"><span class="n">РИС. 3</span><p>Решения по масштабу роли и размеру компании; рамки — целевые, пограничные и нецелевые зоны.</p><span class="src">Источник: личный учёт · оценки «Полномочия» и «Компания (балл)»</span></figcaption>
+   </figure>
+  </div>
+ </section>
+
+ <!-- 05 выводы -->
+ <!-- 04 динамика по неделям -->
+ <section class="sp" id="s4">
+  <div class="grid">
+   <div class="L5"><p class="eyebrow"><b>04</b> — Динамика по неделям</p><h2 id="h4"></h2>
+    <p class="lede fix" id="l4"></p>
+    <p class="lede" id="f4" style="margin-top:.7em"></p>
+    <div class="ctl"><div class="seg" id="wkSeg"><button type="button" aria-pressed="true" data-m="0">Количество</button><button type="button" aria-pressed="false" data-m="1">Доля от этапа выше</button></div></div>
+   </div>
+   <figure class="R8"><div id="wk"></div>
+    <figcaption class="cap"><span class="n">РИС. 4</span><p id="cap4">Площадь квадрата — число за неделю, этап стоит на той неделе, когда случился. Доля — от этапа выше за ту же неделю. Столбец справа — изменение между двумя последними законченными неделями. Пунктир — прогноз: сколько вакансий придёт за неделю с учётом рабочих и нерабочих дней и какая доля обычно идёт дальше, плюс то, что уже ждёт на этапе; где случаев мало, показан диапазон.</p><span class="src">Источник: личный учёт</span></figcaption>
+   </figure>
+  </div>
+ </section>
+
+ <!-- 05 последние десять дней -->
+ <section class="sp" id="s5">
+  <div class="grid">
+   <div class="L5"><p class="eyebrow"><b>05</b> — Последние десять дней</p><h2 id="h5"></h2>
+    <p class="lede" id="l5"></p>
+   </div>
+   <figure class="R8"><div id="days"></div><div class="key" id="daysKey"></div>
+    <figcaption class="cap"><span class="n">РИС. 5</span><p>Площадь квадрата — число за день. Отклики и «мимо» — решения, принятые в этот день.</p><span class="src">Источник: личный учёт</span></figcaption>
+   </figure>
+  </div>
+ </section>
+
+ <!-- 06 почему «мимо» -->
+ <section class="sp" id="s6">
+  <div class="grid">
+   <div class="L5"><p class="eyebrow"><b>06</b> — Почему «мимо»</p><h2 id="h6"></h2>
+    <p class="lede" id="l6"></p>
+   </div>
+   <figure class="R8"><div id="why"></div>
+    <figcaption class="cap"><span class="n">РИС. 6</span><p id="cap6"></p><span class="src">Источник: личный учёт · поле «Причина Мимо»</span></figcaption>
+   </figure>
+  </div>
+ </section>
+
+ <!-- 07 отклик рынка -->
+ <section class="sp" id="s7">
+  <div class="grid">
+   <div class="L5"><p class="eyebrow"><b>07</b> — Ответы работодателей</p><h2 id="h7"></h2>
+    <p class="lede" id="l7"></p>
+   </div>
+   <figure class="R8"><div id="tl"></div><div class="key" id="tlKey"></div>
+    <figcaption class="cap"><span class="n">РИС. 7</span><p>Квадрат — отклик, цвет — текущий статус; внутри строки — по этапам воронки, в каждом этапе от давних к свежим.</p><span class="src">Источник: личный учёт</span></figcaption>
+   </figure>
+  </div>
+ </section>
+
+ <!-- 08 скорость -->
+ <section class="sp" id="sSP">
+  <div class="grid">
+   <div class="L5"><p class="eyebrow"><b>08</b> — Скорость</p><h2 id="hSP"></h2>
+    <p class="lede" id="lSP"></p>
+    <div class="ctl"><div class="seg" id="spSeg"><button type="button" aria-pressed="true" data-m="0">До находки</button><button type="button" aria-pressed="false" data-m="1">До решения</button><button type="button" aria-pressed="false" data-m="2">До отклика</button></div></div>
+   </div>
+   <figure class="R8"><div id="sp"></div><div class="key" id="spKey"></div>
+    <figcaption class="cap"><span class="n">РИС. 8</span><p>Квадрат — отобранная вакансия, цвет — текущий статус; столбцы — сколько дней прошло между двумя датами.</p><span class="src">Источник: личный учёт</span></figcaption>
+   </figure>
+  </div>
+ </section>
+
+ <!-- 09 деньги -->
+ <section class="sp" id="s8">
+  <div class="grid">
+   <div class="L5"><p class="eyebrow"><b>09</b> — Деньги</p><h2 id="h8" class="h3l"></h2>
+    <p class="lede fix" id="l8"></p>
+    <div class="ctl"><div class="seg" id="mnSeg"><button type="button" aria-pressed="true" data-m="p">Масштаб роли</button><button type="button" aria-pressed="false" data-m="k">Размер компании</button></div></div>
+   </div>
+   <figure class="R8"><div id="mn"></div><div class="key" id="mnKey"></div>
+    <figcaption class="cap"><span class="n">РИС. 9</span><p>Квадрат — вакансия с указанной зарплатой, по вертикали — верх вилки в месяц, справа — число вакансий в диапазоне.</p><span class="src">Источник: личный учёт · поля «$ от» и «$ до»</span></figcaption>
+   </figure>
+  </div>
+ </section>
+
+ <!-- 09 как работает отбор -->
+ <section class="sp" id="s9">
+  <div class="grid">
+   <div class="L5"><p class="eyebrow"><b>10</b> — Как работает отбор</p><h2 id="h9" class="h3l"></h2>
+    <p class="lede fix" id="l9"></p>
+    <div class="ctl"><div class="seg" id="stSeg"></div></div>
+   </div>
+   <figure class="R8"><div id="stops"></div>
+    <figcaption class="cap"><span class="n">РИС. 10</span><p>Причины, по которым ИИ отсеял вакансии; одна вакансия — одна главная причина.</p><span class="src">Источник: личный учёт · поле «Стоп-фактор»</span></figcaption>
+</figure>
+  </div>
+ </section>
+
+ <!-- 10 каналы и сайты -->
+ <section class="sp" id="s10">
+  <div class="grid">
+   <div class="L5"><p class="eyebrow"><b>11</b> — Каналы и сайты</p><h2 id="h10" class="h3l"></h2>
+    <p class="lede" id="l9b"></p>
+   </div>
+   <figure class="R8">
+    <div class="srcs" id="srcs"></div>
+    <figcaption class="cap"><span class="n">ТАБЛ. 1</span><p>Каналы и сайты, где нашлась хотя бы одна вакансия. Порядок: по числу отобранных, при равенстве — по доле отобранного.</p><span class="src">Источник: личный учёт · база «Источники»</span></figcaption>
+   </figure>
+  </div>
+ </section>
+ <!-- 12 сайт -->
+ <section class="sp" id="s11">
+  <div class="grid" id="siteBlock">
+   <div class="L5"><p class="eyebrow"><b>12</b> — Сайт <a class="eya" href="https://alexeypopkov.com" target="_blank" rel="noopener">alexeypopkov.com</a></p><h2 id="h11" class="h3l">Сколько людей заходит на сайт и что там делает</h2>
+    <p class="lede">Считаются люди, а не нажатия. Каждый следующий уровень входит в предыдущий. Роботы и заходы владельца исключены, насколько их видно.</p></div>
+   <figure class="R8">
+    <div class="sdays" id="siteDays"></div>
+    <div class="skey" id="siteKey"></div>
+    <div id="siteSrc"></div>
+    <p class="sclk" id="siteClk"></p>
+    <p class="sclk sopen" id="siteOpen"></p>
+    <figcaption class="cap"><span class="n">РИС. 11</span><p id="siteCap">Люди по дням на трёх уровнях.</p><span class="src" id="siteUpd">Источник: Umami</span></figcaption>
+   </figure>
+  </div>
+ </section>
+</div>
+<div id="tip"></div>
+<script src="flow.js"></script>
+<script src="siteblock.js"></script>
+<script>
+(function(){var h=document.body.innerHTML,i=h.indexOf("<script");window.__TPL=i>=0?h.slice(0,i):h})();
+window.__RENDER=function(){
+"use strict";
+var D=Object.assign({},window.DASH);for(var k in window.DASH_ST)if(k!=="ts"&&window.DASH_ST[k]!=null)D[k]=window.DASH_ST[k];
+var S=window.DASH_ST;
+/* три главные площадки; все остальные — одна серая группа */
+var MAINSRC=["HeadHunter","Telegram","LinkedIn"],OTHERS=[];
+var DF=Object.assign({},D);DF.origins=(function(){var o=[],r=["Остальные",0,0,null,0,0];(D.origins||[]).forEach(function(x){if(MAINSRC.indexOf(x[0])>=0)o.push(x);else{OTHERS.push(x);r[1]+=x[1];r[2]+=x[2];r[4]+=x[4]||0;r[5]+=x[5]||0}});o.sort(function(a,b){return b[1]-a[1]});if(r[1])o.push(r);return o})();
+function srcGroup(s){return MAINSRC.indexOf(s)>=0?s:"Остальные"}
+function $(s){return document.querySelector(s)}
+function esc(s){return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;")}
+function dec(x){return String(Math.round(x*10)/10).replace(".",",")}
+function fd(s){var p=s.split("-");return +p[2]+"."+p[1]}
+function plural(n,a,b,c){var m=n%10,h=n%100;return (m===1&&h!==11)?a:(m>=2&&m<=4&&(h<10||h>=20))?b:c}
+
+/* ---------- статусы: порядок и цвета (фиксированные) ---------- */
+var ST=[["","Ждут решения","var(--n-green)"],["Отправлено","Отправлено","var(--n-blue)"],["Просмотрено","Просмотрено","var(--n-purple)"],["Ответ HR","Ответ HR","var(--n-pink)"],["Скрининг HR","Скрининг HR","var(--n-yellow)"],["Собеседование с руководителем","Собеседование с руководителем","var(--n-orange)"],["Оффер","Оффер","var(--n-red)"],["Отказ","Отказ","var(--st-otkaz)"],["Вакансия снята","Вакансия снята","var(--n-gray)"],["Мимо","Мимо","var(--drop)"]];
+var SI={};ST.forEach(function(s,i){SI[s[0]]=i});
+function sti(st){return SI[st||""]!=null?SI[st||""]:0}
+function fdate(c){return c.sent||c.found||c.pub||""}
+/* 20.12: любой квадрат-вакансия на странице открывает свою карточку в Notion (один общий обработчик).
+   Мышь: клик сразу открывает. Касание: первый тап показывает подсказку, второй тап по тому же квадрату открывает. */
+(function(){var last=null,lt=0,pt="mouse";
+ document.addEventListener("pointerdown",function(e){pt=e.pointerType||"mouse"},true);
+ function find(u){var L=(typeof CARDS!=="undefined"?CARDS:[]).concat(typeof MAP!=="undefined"?MAP:[]);for(var i=0;i<L.length;i++)if(L[i].u===u)return L[i];return null}
+ document.addEventListener("click",function(e){var el=e.target&&e.target.closest&&e.target.closest("[data-u]");if(!el||el.closest(".flowbox"))return;
+  var u=el.getAttribute("data-u")||"";if(!/^https?:\/\//.test(u))return;
+  e.stopPropagation();e.preventDefault();
+  var touch=pt==="touch"||pt==="pen";
+  if(touch&&(last!==u||Date.now()-lt>6000)){last=u;lt=Date.now();var m=find(u);if(m&&typeof showTip==="function"&&typeof cardTip==="function")showTip(e,cardTip(m));return}
+  last=null;if(typeof hideTip==="function")hideTip();0},true);
+})();
+
+function byFunnel(a,b){var d=sti(a.st)-sti(b.st);if(d)return d;var x=fdate(a),y=fdate(b);return x<y?-1:x>y?1:0}
+function scol(st){return ST[sti(st)][2]}
+var APPLIED=/^(Отправлено|Без ответа|Просмотрено|Ответ HR|Скрининг HR|Собеседование|Собеседование с руководителем|Оффер|Отказ)$/;
+/* 24.12: «Мимо» с датой отклика (вышел сам) остаётся откликом: достигнутый этап в карточке x[18] (ml); статус «Мимо» и цвет те же */
+function isAp(c){return APPLIED.test(c.st)||(c.st==="Мимо"&&c.ml!=null)}
+var LVL={"Отправлено":0,"Просмотрено":1,"Ответ HR":2,"Скрининг HR":3,"Собеседование":4,"Собеседование с руководителем":4,"Оффер":5};
+function lvl(c){if(c.st==="Мимо"&&c.ml!=null)return c.ml;if(c.st==="Отказ")return LVL[c.stage]!=null?LVL[c.stage]:1;return LVL[c.st]!=null?LVL[c.st]:-1}
+function openNeg(c){return lvl(c)>=2&&c.st!=="Отказ"&&c.st!=="Мимо"&&c.st!=="Вакансия снята"}
+function answered(c){return c.st==="Отказ"||lvl(c)>=2}
+
+/* ---------- записи ---------- */
+var CARDS=(S.cards||[]).map(function(x){return {co:x[0]||"Компания не указана",r:x[1],u:x[2],st:x[3]==="Подготовка"?"":(x[3]||""),stage:x[4],p:x[5],k:x[6],f:x[7],s:x[8],hi:x[9],lo:x[10],pub:x[11],found:x[12],sent:x[13],close:x[14],appr:x[15],src:x[16]||"—",ind:x[17]||"Другое",ml:x[18]==null?null:x[18],sd:x[19]||null}});
+var BYU={};CARDS.forEach(function(c){BYU[c.u]=c});
+var MAP=(S.map||[]).filter(function(x){return x[0]!=null&&x[1]!=null}).map(function(x){var c=BYU[x[4]]||{};return {p:Math.round(x[0]),k:Math.round(x[1]),st:x[2]==="Подготовка"?"":(x[2]||""),u:x[4],co:x[5]||"Компания не указана",r:x[6]||"",s:c.s,src:c.src,ml:c.ml}});
+var ZN=[["Цель",4,5,3,5,"маркетинг целиком, в компании с ресурсами: свобода и масштаб",0],["Строить с нуля",4,5,1,2,"маркетинг целиком, в небольшом бизнесе: свобода, мало ресурсов",1],["Бренд в резюме",3,3,4,5,"маркетинг крупной компании, стратегию задают выше",0],["Компромисс",3,3,3,3,"маркетинг средней компании, решения согласуются с собственником",1],["Правая рука собственника",3,3,1,2,"маленький бизнес, решает собственник, много руками",2],["Винтик в машине",1,2,4,5,"узкий участок в крупной структуре, свободы почти нет",2],["Участок в отделе",1,2,3,3,"одно направление под чужим руководителем",2],["Человек-оркестр",1,2,1,2,"маленький бизнес, всё сам и руками, без команды и бюджета",2]];
+function zlFit(){var sv=document.querySelector("#m1 svg");if(!sv)return;var sc=sv.getBoundingClientRect().width/(sv.viewBox.baseVal.width||1)||1,PH=innerWidth<600,f=(PH?7.5:8.5)/sc,lh=f*1.2;
+ /* подписи зон: 9,5 px на экране (9 px на телефоне), каждая помещается в одну клетку и не заходит на соседние; переносим по словам, а слишком длинное слово — с дефисом; не больше трёх строк */
+ [].forEach.call(document.querySelectorAll("#m1 g.zl"),function(g){var t=g.querySelector("text"),W=+g.getAttribute("data-w"),yb=+g.getAttribute("data-y");
+  t.setAttribute("font-size",f);t.setAttribute("letter-spacing","0");
+  function len(s){t.textContent=s;return t.getComputedTextLength()}
+  if(PH){var pad=3/sc;W=W+16-2*pad;t.setAttribute("x",+t.getAttribute("x")-8+pad)}var ws=t.textContent.split(" "),ln=[],cur="",mw=Math.max.apply(null,ws.map(function(w){return len(w)}));if(mw>W){var f2=Math.max(6.5/sc,f*W/mw);t.setAttribute("font-size",f2);lh=f2*1.2}else lh=f*1.2;
+  ws.forEach(function(w){var nx=cur?cur+" "+w:w;if(len(nx)<=W){cur=nx;return}if(cur){ln.push(cur);cur=""}
+   var hp=w.indexOf("-");if(len(w)>W&&hp>0&&len(w.slice(0,hp+1))<=W){ln.push(w.slice(0,hp+1));w=w.slice(hp+1)}
+   while(len(w)>W){var k=w.length-1;while(k>2&&len(w.slice(0,k)+"-")>W)k--;ln.push(w.slice(0,k)+"-");w=w.slice(k)}cur=w});
+  if(cur)ln.push(cur);
+  t.textContent=ln[0];t.setAttribute("y",yb-(ln.length-1)*lh);
+  for(var q=1;q<ln.length;q++){var t2=t.cloneNode(false);t2.textContent=ln[q];t2.setAttribute("y",yb-(ln.length-1-q)*lh);g.appendChild(t2)}})}
+function alignM3(){var c=document.getElementById("m3ctl"),e=document.querySelector("#m1 rect.cell");if(!c||!e)return;var r=e.getBoundingClientRect();if(!r.width)return;var m=parseFloat(c.style.marginLeft)||0;c.style.marginLeft=Math.max(0,Math.round(m+r.left-c.getBoundingClientRect().left))+"px"}
+/* узкий экран: список вакансий 03 стоит под картой, а не над кнопками */
+function placeM1List(){var l=document.getElementById("m1List"),f=document.querySelector("#s3 figure"),h=document.querySelector("#s3 .L5");if(!l||!f||!h)return;
+ if(innerWidth<=899.98){if(l.parentNode!==f.parentNode||l.previousElementSibling!==f)f.parentNode.insertBefore(l,f.nextSibling);l.classList.add("m1m")}
+ else if(l.parentNode!==h){h.appendChild(l);l.classList.remove("m1m")}}
+addEventListener("resize",function(){placeM1List()});
+function zoneOf(p,k){for(var i=0;i<ZN.length;i++){var z=ZN[i];if(p>=z[1]&&p<=z[2]&&k>=z[3]&&k<=z[4])return i}return -1}
+MAP.forEach(function(m){m.z=zoneOf(m.p,m.k)});
+
+var days=D.days||[],found=days.reduce(function(a,d){return a+d[1]},0);
+window.setUpdated=function(ts){var dd=ts?new Date(Date.parse(ts)+3*36e5):new Date(Date.parse(D.updated||days[days.length-1][0])),dk=dd.toISOString().slice(0,10),N=Math.round((Date.parse(dk)-Date.parse("2026-12-08"))/864e5)+1,MN=["января","февраля","марта","апреля","мая","июня","июля","августа","сентября","октября","ноября","декабря"],hm=ts?String(dd.getUTCHours()).padStart(2,"0")+":"+String(dd.getUTCMinutes()).padStart(2,"0"):"",dt=dd.getUTCDate()+" "+MN[dd.getUTCMonth()];var nw=new Date(Date.now()+3*36e5),nk=nw.toISOString().slice(0,10),N2=Math.round((Date.parse(nk)-Date.parse("2026-12-08"))/864e5)+1;$("#issue").textContent="День "+N2+" · "+nw.getUTCDate()+" "+MN[nw.getUTCMonth()]+" "+nw.getUTCFullYear();$("#mastMeta").textContent="";$("#bandU").textContent="Обновлено "+String(dd.getUTCDate()).padStart(2,"0")+"."+String(dd.getUTCMonth()+1).padStart(2,"0")+(hm?" · "+hm:"")};setUpdated((window.DASH_ST&&window.DASH_ST.ts)||null);
+var SN=D.seen;$("#src1").textContent="Источник: личный учёт · "+(SN?"просмотрено "+nf(SN.total)+" (Telegram "+nf(SN.tg)+", hh "+nf(SN.hh)+") · ":"")+"найдено "+found+"";
+
+/* ---------- подсказка ---------- */
+var tip=$("#tip");
+function showTip(e,h){tip.innerHTML=h;tip.style.display="block";var x=e.clientX+14,y=e.clientY+14,w=tip.offsetWidth,hh=tip.offsetHeight;if(x+w>innerWidth-8)x=e.clientX-w-14;if(y+hh>innerHeight-8)y=e.clientY-hh-14;tip.style.left=x+"px";tip.style.top=y+"px"}
+function hideTip(){tip.style.display="none"}
+function cardTip(c){return "<b>"+esc(c.co)+"</b><span>"+esc(c.r)+"</span><span>"+esc(ST[sti(c.st)][1])+(c.s!=null?" · оценка "+dec(c.s):"")+(c.src?" · "+esc(c.src):"")+"</span>"}
+
+/* ================= ЗАГОЛОВКИ-ВЫВОДЫ ================= */
+/* доли словами: так заголовок читается быстрее, чем дробь */
+function share(n,d){var p=d?n/d:0;if(p>=.97)return "все";if(p>=.9)return "почти все";if(p>=.75&&p<.85)return "три четверти";if(p>=.7&&p<.75)return "почти три четверти";if(p>.6&&p<.7)return "две трети";if(p>.55)return "больше половины";if(p>=.45)return "половина";if(p>=.4)return "почти половина";if(p>=.3)return "треть";if(p>=.23)return "четверть";if(p>=.18)return "пятая часть";return Math.round(p*100)+"%"}
+function each(n,d){var k=d/Math.max(1,n);if(k<1.15)return "каждый";var r=Math.round(k),w={2:"второй",3:"третий",4:"четвёртый",5:"пятый",6:"шестой",7:"седьмой",8:"восьмой",9:"девятый",10:"десятый"}[r];return w?"каждый "+w:"один из "+r}
+function eachF(n,d){return each(n,d).replace("каждый","каждая").replace("второй","вторая").replace("третий","третья").replace("четвёртый","четвёртая").replace("пятый","пятая").replace("шестой","шестая").replace("седьмой","седьмая").replace("восьмой","восьмая").replace("девятый","девятая").replace("десятый","десятая").replace("один из","одна из")}
+function eachAcc(n,d){var q=d/Math.max(1,n);if(q<1.15)return "каждую";var w={2:"вторую",3:"третью",4:"четвёртую",5:"пятую",6:"шестую",7:"седьмую",8:"восьмую",9:"девятую",10:"десятую"}[Math.round(q)];return w?"каждую "+w:null}
+function pc(n,d){return Math.round(n/Math.max(1,d)*100)+"%"}
+function times(a,b){var k=a/Math.max(.0001,b);if(k>=1.8&&k<2.3)return "вдвое";if(k>=2.7&&k<3.4)return "втрое";if(k>=1.3)return "в "+dec(k)+" раза";return null}
+function delta(a,b){var p=Math.round((a-b)/Math.max(1,b)*100);return (p>0?"+":p<0?"−":"±")+Math.abs(p)+"%"}
+var WHYH={"Не мой продукт":["продукт не свой","из-за продукта"],"Низкая компенсация":["мало платят","из-за денег"],"Исполнительская роль":["роль исполнителя","из-за роли исполнителя"],"Малый масштаб":["масштаб мал","из-за малого масштаба"],"Нет профильного опыта":["нужен чужой отраслевой опыт","из-за отраслевого опыта"],"Офис в России":["нужен офис в России","из-за офиса в России"]};
+var ZH=["полный маркетинг в компании с ресурсами","маркетинг с нуля в небольшом бизнесе","маркетинг крупной компании","маркетинг средней компании","роли при собственнике в небольшом бизнесе","узкие участки в корпорациях","одно направление под чужим руководством","всё сам в маленьком бизнесе"];
+var INS=[];
+var APL=(D.apps||[]).filter(function(a){return a[3]!==0||APPLIED.test(a[1])}),SEL=APL.length,MIMO=APL.filter(function(a){return a[1]==="Мимо"&&a[5]==null}).length,APn=APL.filter(function(a){return APPLIED.test(a[1])||(a[1]==="Мимо"&&a[5]!=null)}).length;
+var AP=CARDS.filter(function(c){return isAp(c)}),ANS=AP.filter(answered).length;
+/* 1. путь: где после отбора теряется больше всего */
+(function(){
+ var noans=AP.filter(function(c){return c.st==="Отправлено"||c.st==="Просмотрено"}).length,rej=AP.filter(function(c){return c.st==="Отказ"}).length;
+ var pm=MIMO/SEL,pn=noans/AP.length,pr=rej/AP.length,v;
+ function C(x){return x.charAt(0).toUpperCase()+x.slice(1)}
+ if(pm>=pn&&pm>=pr)v=[C(share(SEL-APn,SEL))+" отобранного не доходит до отклика",
+   "Отклик получает "+(eachF(APn,SEL).indexOf("каждая")===0?eachF(APn,SEL)+" отобранная вакансия":pc(APn,SEL)+" отобранного"),
+   pc(MIMO,SEL)+" отобранного отклонено ещё до отклика"];
+ else if(pn>=pr)v=[C(share(noans,AP.length))+" откликов остаётся без ответа","Без ответа: "+pc(noans,AP.length)+" откликов"];
+ else v=[C(share(rej,AP.length))+" откликов заканчивается отказом","Отказы: "+pc(rej,AP.length)+" откликов"];
+ INS.push({id:1,where:"Путь вакансий",v:v,r:"после отбора ИИ сравниваем три потери: отобранное без отклика (доля от отобранных), отклики без ответа и отказы (доли от откликов). Заголовок — про самую большую."});
+ INS.push({id:6,where:"Путь вакансий, итог",v:[pc(ANS,found)+" найденного доходит до ответа работодателя","Из "+found+" найденных вакансий ответ пришёл по "+ANS],r:"всё найденное против откликов, на которые работодатель ответил, включая отказ. Запасной заголовок, когда сильнее ничего нет."});
+})();
+/* 2. площадки */
+(function(){
+ var by={};CARDS.forEach(function(c){var b=by[c.src]=by[c.src]||{n:0,a:0,r:0};b.n++;if(isAp(c)){b.a++;if(answered(c))b.r++}});
+ var arr=Object.keys(by).filter(function(k){return by[k].a>=3}).sort(function(a,b){return by[b].r/by[b].a-by[a].r/by[a].a});
+ var big=Object.keys(by).sort(function(a,b){return by[b].n-by[a].n})[0],best=arr[0];
+ if(best&&best!==big){var A=by[best],B=by[big],tm=times(A.r/A.a,B.r/B.a);
+  INS.push({id:2,where:"Каждая вакансия",v:["Ответы на отклики: "+best+" "+pc(A.r,A.a)+", "+big+" "+pc(B.r,B.a),"На вакансии из "+best+" отвечают "+(tm||"чаще")+(tm?" чаще":"")+", чем на вакансии с "+big],r:"для площадок с тремя и больше откликами считаем долю откликов, на которые ответил работодатель, и сравниваем лучшую площадку с самой крупной. Пока откликов мало, это сигнал, а не закон."});
+ }else INS.push({id:2,where:"Каждая вакансия",v:[big+": "+pc(by[big].n,CARDS.length)+" отобранных вакансий"],r:"доля самой крупной площадки среди отобранных."});
+})();
+/* 3. оценка и отказы */
+(function(){
+ function avg(a){return a.length?a.reduce(function(x,c){return x+c.s},0)/a.length:null}
+ var a1=avg(CARDS.filter(function(c){return c.st==="Отказ"&&c.s!=null})),a2=avg(CARDS.filter(function(c){return isAp(c)&&c.st!=="Отказ"&&c.s!=null}));
+ if(a1!=null&&a2!=null&&a1-a2>=.8)INS.push({id:3,where:"Каждая вакансия, разрез «Оценка»",v:["Отказы приходят на самые сильные совпадения: "+dec(a1)+" против "+dec(a2),"Отказывают там, где совпадение лучше всего"],r:"средняя оценка вакансий с отказом против остальных откликов. Говорим, только если разница больше 0,8 балла."});
+ else if(a1!=null&&a2!=null&&a2-a1>=.8)INS.push({id:3,where:"Каждая вакансия, разрез «Оценка»",v:["Отказывают там, где совпадение слабее","Отказы — на вакансиях с оценкой "+dec(a1)+", ответы — на "+dec(a2)],r:"средняя оценка вакансий с отказом против остальных откликов, при разнице больше 0,8 балла."});
+})();
+/* 4. неделя к неделе */
+(function(){
+ function wk(s){var d=new Date(s+"T00:00:00Z"),day=(d.getUTCDay()+6)%7;d.setUTCDate(d.getUTCDate()-day);return d.toISOString().slice(0,10)}
+ function wd(s){return (new Date(s+"T00:00:00Z").getUTCDay()+6)%7}
+ function isoW(s){var d=new Date(s+"T00:00:00Z");d.setUTCDate(d.getUTCDate()+3-((d.getUTCDay()+6)%7));var y=new Date(Date.UTC(d.getUTCFullYear(),0,4));return 1+Math.round(((d-y)/864e5-3+((y.getUTCDay()+6)%7))/7)}
+ var last=days[days.length-1][0],cw=wk(last),lim=wd(last),W={};days.forEach(function(d){var k=wk(d[0]);if(k!==cw&&wd(d[0])>lim)return;W[k]=W[k]||[0,0];W[k][0]+=d[1];W[k][1]+=d[2]});var ks=Object.keys(W).sort();
+ if(ks.length<2)return;var a=W[ks[ks.length-1]],b=W[ks[ks.length-2]],up1=a[0]>=b[0],up2=a[1]>=b[1];
+ var ph=up1&&!up2?"Сбор шире, отбор строже":up1&&up2?"Поиск нашёл больше, и подходящего тоже больше":!up1&&up2?"Находок меньше, но подходящего больше":"Неделя слабее прошлой и по находкам, и по отбору";
+ INS.push({id:4,where:"Ритм",v:[ph,"Неделя "+isoW(last)+": находок "+delta(a[0],b[0])+", отобранных "+delta(a[1],b[1])],r:"текущая неделя против тех же дней прошлой: сколько найдено и сколько отобрано, в процентах."});
+})();
+/* 5. причины «мимо» */
+(function(){
+ var W={};(D.why||[]).forEach(function(w){W[w[1]]=(W[w[1]]||0)+1});var all=(D.why||[]).length;
+ var top=Object.keys(W).filter(function(k){return k!=="Другое"}).sort(function(a,b){return W[b]-W[a]});if(top.length<2)return;
+ var t=top[0],h=WHYH[t]||[t.toLowerCase(),"из-за «"+t.toLowerCase()+"»"],m=W["Низкая компенсация"]||0,v=[];
+ if(t!=="Низкая компенсация"&&m)v.push((t==="Не мой продукт"?"Продукт":C0(h[1].replace(/^из-за /,"")))+" важнее денег: "+pc(W[t],all)+" отказов против "+pc(m,all));
+ v.push(C0(each(W[t],all))+" отказ — "+h[1]+(t!=="Низкая компенсация"?", а не из-за денег":""));
+ v.push("Самая частая причина отказа — "+({"Не мой продукт":"чужой продукт","Низкая компенсация":"деньги","Исполнительская роль":"роль исполнителя","Малый масштаб":"малый масштаб"}[t]||t.toLowerCase()));
+ INS.push({id:5,where:"Мои отказы",v:v,r:"самая частая причина «мимо», без «Другое». Причины из базы переводятся на человеческий язык; сравнение с деньгами — только если деньги не первые."});
+})();
+/* 7–8. карта решений */
+(function(){
+ var Z=ZN.map(function(){return {n:0,a:0,m:0}});MAP.forEach(function(m){if(m.z<0)return;var z=Z[m.z];z.n++;if(isAp(m))z.a++;if(m.st==="Мимо")z.m++});
+ var g=Z[0],tn=MAP.length,ta=Z.reduce(function(s,z){return s+z.a},0),mx=0,bz=0;Z.forEach(function(z,i){if(z.m>Z[mx].m)mx=i;if(z.a>Z[bz].a)bz=i});
+ INS.push({id:7,where:"Карта решений",v:["Целевые роли — "+share(g.n,tn)+" вакансий, но "+share(g.a,ta)+" откликов","Отклик получает "+(eachF(g.a,g.n).indexOf("каждая")===0?eachF(g.a,g.n):pc(g.a,g.n))+" целевая вакансия и "+(eachF(ta-g.a,tn-g.n).indexOf("каждая")===0?eachF(ta-g.a,tn-g.n):pc(ta-g.a,tn-g.n))+" остальная","Чаще всего пропускаются "+ZH[mx]],r:"доля зоны «Цель» среди всех решений против её доли среди откликов; отдельно — зона, где больше всего «мимо», названная словами, а не кодом зоны."});
+ INS.push({id:8,where:"Карта решений, строки",v:[bz===0?C0(each(Z[bz].a,ta))+" отклик — целевой":C0(share(Z[bz].a,ta))+" откликов — "+ZH[bz],C0(share(Z[bz].a,ta))+" откликов уходит в "+(bz===0?"целевую зону":"зону «"+ZN[bz][0]+"»")],r:"зона, куда пришлось больше всего откликов, и её доля от всех откликов."});
+})();
+function insBy(id){for(var i=0;i<INS.length;i++)if(INS[i].id===id)return INS[i]}
+function C0(x){return x.charAt(0).toUpperCase()+x.slice(1)}
+function cap1(s){return s.charAt(0).toUpperCase()+s.slice(1)}
+function put(h,r,o){if(!o)return;$(h).textContent=o.v[0];$(r).textContent=cap1(o.r)}
+if($("#insN"))$("#insN").textContent=INS.length;
+$("#h1").textContent=insBy(1).v[0];
+if($("#ins"))$("#ins").innerHTML=INS.map(function(o){return '<li><div><h3>'+esc(o.v[0])+'</h3>'+(o.v.length>1?'<ul class="alt">'+o.v.slice(1).map(function(x){return '<li>'+esc(x)+'</li>'}).join("")+'</ul>':'')+'<div class="where">Где стоит: '+esc(o.where)+'</div></div><p class="rule-note">'+esc(cap1(o.r))+'</p></li>'}).join("");
+
+/* ---------- тексты левой колонки: только смысл ---------- */
+(function(){
+ var reach=function(f){return CARDS.filter(f).length},scr=reach(function(c){return lvl(c)>=3&&c.st!=="Отказ"}),iv=reach(function(c){return lvl(c)>=4&&c.st!=="Отказ"});
+ var mim=CARDS.filter(function(c){return c.st==="Мимо"}).length,ar=APn?ANS/APn:0;
+ $("#l1").textContent="Из "+SEL+" "+plural(SEL,"отобранной вакансии","отобранных вакансий","отобранных вакансий")+" отклик получили "+APn+", ещё "+mim+" отклонены. "+(ar>=.4?"Сам отклик при этом работает: работодатели ответили на "+ANS+" из "+APn+".":"Работодатели ответили только на "+ANS+" из "+APn+", так что слабое место не только в отборе, но и в самом отклике.")+(scr&&!iv?" До скрининга дошли "+scr+", собеседований пока нет.":"");
+ var O=(D.origins||[]).slice().sort(function(a,b){return b[1]-a[1]}),M=O.filter(function(o){return MAINSRC.indexOf(o[0])>=0}),R=O.filter(function(o){return MAINSRC.indexOf(o[0])<0}),rest=R.reduce(function(s,o){return s+o[1]},0);
+ var bestO=O.filter(function(o){return o[1]>=8}).sort(function(a,b){return b[2]/b[1]-a[2]/a[1]})[0];
+ $("#b1").textContent="Поток держится на "+M[0][0]+": "+pc(M[0][1],found)+" находок. Остальные "+R.length+" "+plural(R.length,"площадка","площадки","площадок")+" вместе дают "+pc(rest,found)+(bestO&&bestO[0]!==M[0][0]?", но точнее всех «"+bestO[0]+"»: там подходит "+pc(bestO[2],bestO[1])+" найденного против "+pc(M[0][2],M[0][1])+" у "+M[0][0]+".":".");
+})();
+function avgS(L){L=L.filter(function(c){return c.s!=null});return L.length?L.reduce(function(a,c){return a+c.s},0)/L.length:null}
+function head2(){
+ if(cut===0)return insBy(2).v[0];
+ if(cut===1){var w=CARDS.filter(function(c){return !c.st}).length,iw=CARDS.filter(function(c){return isAp(c)&&c.st!=="Отказ"}).length;return iw+" "+plural(iw,"отклик ждёт","отклика ждут","откликов ждут")+" ответа работодателя, "+w+" "+plural(w,"вакансия ждёт","вакансии ждут","вакансий ждут")+" решения"}
+ if(cut===2){var G={};CARDS.forEach(function(c){var g=G[c.ind]=G[c.ind]||[0,0];g[0]++;if(isAp(c))g[1]++});var ks=Object.keys(G).filter(function(k){return k!=="Другое"&&G[k][0]>=4}).sort(function(a,b){return G[b][1]/G[b][0]-G[a][1]/G[a][0]}),b=ks[0];
+  return b?"Чаще всего отклик получают вакансии из «"+b+"»: "+pc(G[b][1],G[b][0]):"Сферы отобранных вакансий"}
+ var hi=CARDS.filter(function(c){return c.s!=null&&c.s>=7}),lo=CARDS.filter(function(c){return c.s!=null&&c.s<6}),r1=hi.filter(function(c){return isAp(c)}).length,r0=lo.filter(function(c){return isAp(c)}).length;
+ return "С оценкой от 7 отклик получает "+every(r1,hi.length)+" вакансия, с оценкой ниже 6 — "+every(r0,lo.length)}
+function every(r,n){if(!n||!r)return "ни одна";var k=Math.round(n/r),O=["","","вторая","третья","четвёртая","пятая","шестая","седьмая","восьмая","девятая","десятая","одиннадцатая","двенадцатая","тринадцатая","четырнадцатая","пятнадцатая"];return k>=2&&k<=15&&Math.abs(r/n-1/k)<.04?"каждая "+O[k]:pc(r,n)}
+function lede2(){
+ if(cut===0){var by={};CARDS.forEach(function(c){var b=by[c.src]=by[c.src]||{n:0,a:0,r:0};b.n++;if(isAp(c)){b.a++;if(answered(c))b.r++}});var k=Object.keys(by).sort(function(a,b){return by[b].n-by[a].n})[0],B=by[k],alt=Object.keys(by).filter(function(x){return x!==k&&by[x].a>=3}).sort(function(a,b){return by[b].r/by[b].a-by[a].r/by[a].a})[0];
+  return "Объём даёт "+k+": "+pc(B.n,CARDS.length)+" отобранного и "+B.a+" из "+APn+" откликов, но ответили там на "+B.r+" из "+B.a+"."+(alt&&by[alt].r/by[alt].a>B.r/B.a?" В "+alt+" откликов меньше — "+by[alt].a+", зато ответ пришёл на "+(by[alt].r===by[alt].a?"все":by[alt].r)+". Вакансий оттуда мало.":"")}
+ if(cut===1){var w=CARDS.filter(function(c){return !c.st}).length,iw=CARDS.filter(function(c){return isAp(c)&&c.st!=="Отказ"}).length,cl=CARDS.length-w-iw;
+  return "Решения ждут "+w+" "+plural(w,"вакансия","вакансии","вакансий")+" из "+CARDS.length+", остальное уже разобрано. У работодателей в работе "+iw+" "+plural(iw,"отклик","отклика","откликов")+"."}
+ if(cut===2){var G={};CARDS.forEach(function(c){var g=G[c.ind]=G[c.ind]||[0,0];g[0]++;if(isAp(c))g[1]++});var ks=Object.keys(G).filter(function(k){return k!=="Другое"}),top=ks.sort(function(a,b){return G[b][0]-G[a][0]})[0],best=ks.filter(function(k){return G[k][0]>=4}).sort(function(a,b){return G[b][1]/G[b][0]-G[a][1]/G[a][0]})[0];
+  return "Объём и интерес расходятся: больше всего отобранного в сфере «"+top+"» ("+G[top][0]+"), но откликов там "+G[top][1]+". Охотнее всего отклик получают вакансии из «"+best+"»: "+G[best][1]+" из "+G[best][0]+". Сфера влияет на решение сильнее, чем её доля на рынке."}
+ var a1=avgS(AP),a2=avgS(CARDS.filter(function(c){return c.st==="Мимо"}));
+ return "Средняя оценка вакансий с откликом — "+dec(a1)+", отклонённых — "+dec(a2)+"."+(Math.abs(a1-a2)<.5?" Оценка ИИ почти не разделяет эти решения: отбор идёт по тому, чего в баллах нет.":"")}
+function lede3(){
+ var MM=MAP.filter(function(m){return m1mode?true:!m.st}),Z=ZN.map(function(){return {n:0,a:0}});MM.forEach(function(m){if(m.z>=0){Z[m.z].n++;if(isAp(m))Z[m.z].a++}});
+ var mx=0;Z.forEach(function(z,i){if(z.n>Z[mx].n)mx=i});var ta=Z.reduce(function(t,z){return t+z.a},0);
+ if(!m1mode)return "Из "+MM.length+" вакансий, ждущих решения, в целевую зону попадают "+Z[0].n+". Больше всего ждёт "+ZH[mx]+": "+Z[mx].n+".";
+ return "Рынок предлагает в основном "+ZH[mx]+": "+Z[mx].n+" из "+MM.length+", а откликов там "+Z[mx].a+". В целевую зону попадает "+Z[0].n+" "+plural(Z[0].n,"вакансия","вакансии","вакансий")+", и отклик получает "+(Z[0].n?pc(Z[0].a,Z[0].n):"0%")+" из них. Откликов станет больше, если найти больше вакансий в целевой зоне, а не пересматривать остальные."}
+
+/* ================= 01 ПУТЬ ВАКАНСИЙ ================= */
+var FILTER=null; /* {name, pred} */
+var srcNames=DF.origins.map(function(o){return o[0]});
+function predFor(name){
+ if(srcNames.indexOf(name)>=0){if(name==="Остальные")return function(c){return srcNames.indexOf(c.src)<0};return function(c){return c.src===name}}
+ var zq=/^Без ответа(\u200b+)$/.exec(name);if(zq){var zl=zq[1].length+1;return function(c){return lvl(c)===zl&&c.st!=="Отказ"&&c.st!=="Мимо"&&c.st!=="Оффер"&&c.sd&&(Date.now()-Date.parse(c.sd))/864e5>=5}}
+ switch(name){
+  case "Найдено ИИ":case "Отобрано ИИ":return function(){return true};
+  case "Отсеяно ИИ":return function(){return false};
+  case "Отправлено":return function(c){return isAp(c)};
+  case "Мимо":return function(c){return c.st==="Мимо"};
+  case "Ждут решения":case "Ждут":return function(c){return !c.st};
+  case "Вакансия снята":case "Снята":return function(c){return c.st==="Вакансия снята"};
+  case "Просмотрено":return function(c){return lvl(c)>=1};
+  case "Ответ HR":return function(c){return lvl(c)>=2&&c.st!=="Отказ"};
+  case "Скрининг HR":return function(c){return lvl(c)>=3&&c.st!=="Отказ"};
+  case "Собеседование":case "Собеседование с руководителем":return function(c){return lvl(c)>=4&&c.st!=="Отказ"};
+  case "Оффер":return function(c){return c.st==="Оффер"};
+  case "Отказ":return function(c){return c.st==="Отказ"};
+  case "Не просмотрено":return function(c){return c.st==="Отправлено"};
+  case "Без ответа":return function(c){return c.st==="Просмотрено"};
+ }return null}
+var flowEls=[];
+/* колонки пути = колонки страницы: 12 колонок, промежуток 24 px.
+   Сверху: площадки — от края сетки, «Найдено» → кол. 6 (линия разворота над рисунком), «Отобрано» → кол. 9, решения → кол. 11.
+   Снизу шесть этапов через две колонки: 1, 3, 5, 7, 9, 11. Подписи площадок — внутри лент. */
+window.FLOWLAYOUT=function(W){var g=24,step=(W-11*g)/12+g,col=function(i){return i*step};return {lm:0,S1:2*step,cpos:[0,col(4),col(8),col(10)],x2:[0,col(2),col(4),col(6),col(8),col(10)]}};
+/* Мобильный путь вакансий (<600 px, 20.12): у каждого этапа крупное число и одна полоса 12 px во всю ширину —
+   как разошлись вакансии предыдущего этапа: дальше (цвет следующего этапа), ждут, выбывшие (серые по убыванию). Числа — из flow.js (window.__FLOWNUM). */
+window.mflowS=function(W){var F=window.__FLOWNUM;if(!F)return"";var o="",y=0,cv=document.createElement("canvas").getContext("2d");
+ function tw(t,f){cv.font=f;return cv.measureText(t).width}
+ function es(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;")}
+ function tint(c,p){return "color-mix(in srgb,"+c+" "+p+"%,var(--paper))"}
+ function T(x,y,s,o){o=o||{};return '<text x="'+x+'" y="'+y+'"'+(o.a?' text-anchor="'+o.a+'"':'')+' style="font:'+(o.w||400)+' '+(o.s||13)+'px '+(o.m?'\'Geist Mono\'':o.d?'var(--fd)':'var(--ft)')+';'+(o.d?'letter-spacing:-.02em;':'')+'fill:'+(o.c||'var(--ink)')+'">'+s+'</text>'}
+ var LF="400 10px Geist Mono",SC=["var(--n-blue)","var(--n-purple)","var(--n-pink)","var(--n-yellow)","var(--n-orange)","var(--n-red)"],S=["Отправлено","Просмотрено","Ответ HR","Скрининг HR","Собеседование с руководителем","Оффер"];
+ var AB={"HeadHunter":"HH","Telegram":"ТГ","LinkedIn":"LI","Хабр Карьера":"Хабр"};
+ var PR=(typeof D!=="undefined"&&D&&+D.postsRead)||0,R=[];
+ /* первый ряд (только мобильная версия): сколько публикаций система прочитала всего — сумма «Постов прочитано» в базе «Источники» */
+ if(PR>F.found)R.push({n:"Просмотрено",v:PR,seg:[["Найдено",F.found,"var(--ink)"],["Не подошли",PR-F.found,"var(--drop)"]]});
+ R=R.concat([{n:"Найдено ИИ",v:F.found,of:PR>F.found?PR:0,seg:F.src.map(function(x){return [AB[x[0]]||x[0],x[1],x[2]]})},
+  {n:"Отобрано ИИ",v:F.sel,of:F.found,seg:[["Отобрано",F.sel,"var(--n-green)"],["Отсеяно ИИ",F.out,"var(--drop)"]]},
+  {n:"Отправлено",v:F.applied,of:F.sel,seg:[["Отправлено",F.applied,SC[0]],["Ждут решения",F.wait,tint("var(--n-green)",45)],["Вакансия снята",F.snyata,"var(--n-gray)"],["Мимо",F.mimo,"var(--drop)"]]}]);
+ /* ожидание показываем только на первых двух шагах откликов, дальше оно не важно */
+ for(var i=0;i<5;i++){var dr=(F.rej[i]||0)+(F.mrej?F.mrej[i]||0:0)+(i>=2?F.nl[i]||0:0);if(!F.reach[i+1]&&!dr)break;R.push({n:S[i+1],v:F.reach[i+1],of:F.reach[i],seg:[[S[i+1],F.reach[i+1],SC[i+1]],["Ждут ответа",i<2?F.wt[i]:0,tint(SC[i],45)],["Отказ",F.rej[i],"var(--st-otkaz)"],["Мимо",F.mrej?F.mrej[i]:0,"var(--drop)"],[i?"Без ответа":"Не просмотрено",F.nl[i],"var(--drop)"]]})}
+ R.forEach(function(r,ri){var sg=r.seg.filter(function(x){return x[1]>0}),tot=sg.reduce(function(a,x){return a+x[1]},0),x=0;
+  o+='<g class="msr">'+T(0,y+36,r.v,{s:40,d:1}).replace('<text ','<text class="mnum" ')+T(W,y+14,es(r.n),{a:"end",s:13,w:500})+(r.of?T(W,y+32,Math.round(r.v/r.of*100)+"% от "+r.of,{a:"end",s:11,m:1,c:"var(--ink3)"}):"");
+  var by=y+48;o+='<rect class="mtrack" x="0" y="'+by+'" width="'+W+'" height="12" style="fill:var(--rule)"/>';
+  /* подписи всех сегментов строго одной строкой под полосой, в том же порядке: квадрат 8 px + число + название.
+     Подбираем кегль и промежутки, чтобы строка уместилась в ширину; переносов нет */
+  var fit=[[10,16],[10,12],[10,9],[9.5,8],[9,7]].filter(function(z){var f="400 "+z[0]+"px Inter",t=0;sg.forEach(function(g,k){t+=11+tw(g[1]+" "+g[0],f)+(k?z[1]:0)});return t<=W})[0]||[8,6],FS=fit[0],GP=fit[1],LFi="400 "+FS+"px Inter",lx=0,ln=0;
+  sg.forEach(function(g){var w=g[1]/tot*W;o+='<rect class="mseg" x="'+x+'" y="'+by+'" width="'+Math.max(1,w-(x+w<W-1?1:0))+'" height="12" style="fill:'+g[2]+'"><title>'+es(g[0]+": "+g[1])+'</title></rect>';x+=w;
+   var lab=g[1]+" "+g[0],lw=11+tw(lab,LFi),ly=by+27;o+='<g class="mlb"><rect x="'+lx+'" y="'+(ly-8)+'" width="8" height="8" style="fill:'+g[2]+'"/>'+T(lx+11,ly,es(lab),{s:FS,c:"var(--ink2)"})+'</g>';lx+=lw+GP});
+  var nl=ln+1;
+  o+='</g>';y+=92+(nl-1)*15});
+ return '<svg class="mflow mS" viewBox="0 0 '+W+' '+y+'" width="'+W+'" height="'+y+'" style="display:block;overflow:visible">'+o+'</svg>'};
+
+function drawFlow(){
+ var box=$("#flow"),W=Math.max(320,box.clientWidth||1100);
+ var fsv=window.flowSVG(DF,W);box.innerHTML=(W<600&&window.__FLOWNUM)?window.mflowS(W):fsv;box.classList.toggle("mob",W<600);flowEls=[];journalize(box);
+ box.querySelectorAll("path,rect").forEach(function(el){var t=el.querySelector("title");if(!t)return;var s=t.textContent;t.remove();
+  var m=s.match(/^(.+?) → (.+?): (\d+)/),o;
+  if(m)o={el:el,link:true,a:m[1],b:m[2],v:+m[3],txt:s};else{var n=s.match(/^(.+?): (\d+)(.*)$/);if(!n)return;o={el:el,link:false,a:n[1],b:n[1],v:+n[2],txt:s,extra:n[3]}}
+  if(box.classList.contains("mob")){var FN={"HH":"HeadHunter","ТГ":"Telegram","LI":"LinkedIn"};el.addEventListener("click",function(e){showTip(e,"<b>"+o.v+"</b><span>"+esc(FN[o.a]||o.a)+"</span>");clearTimeout(window.__mtt);window.__mtt=setTimeout(hideTip,2500)});return}
+  el.classList.add("fx");flowEls.push(o);
+  el.addEventListener("mouseenter",function(e){hl(o);showTip(e,o.link?"<b>"+o.v+"</b><span>"+esc(o.a)+" → "+esc(o.b)+"</span>":"<b>"+o.v+"</b><span>"+esc(o.a)+esc((o.extra||"").replace(/^ · /," · "))+"</span>"+(o.a==="Остальные"?"<span>"+OTHERS.map(function(x){return esc(x[0])+" "+x[1]}).join(", ")+"</span>":""))});
+  el.addEventListener("mousemove",function(e){showTip(e,tip.innerHTML)});
+  el.addEventListener("mouseleave",function(){hideTip();restore()});
+  el.addEventListener("click",function(){setFilter(o.link&&srcNames.indexOf(o.a)>=0?o.a:o.b,o)});
+ });
+ if(box.classList.contains("mob")&&FILTER){FILTER=null;$("#fbar").innerHTML="";drawMx&&typeof drawMx=="function"&&drawMx()}
+ restore();
+}
+/* типографика журнала поверх того же рисунка: форма, ленты и цвета не меняются */
+function journalize(box){if(box.querySelector(".mflow"))return;
+ box.querySelectorAll("text").forEach(function(t){
+  if(/^Отклики крупно/.test(t.textContent)){t.textContent="ОТКЛИКИ КРУПНО";t.setAttribute("class","");t.setAttribute("font-size","11");t.setAttribute("font-weight","500");t.setAttribute("letter-spacing",".06em");t.setAttribute("font-family","Geist Mono");t.style.fill="var(--ink)";return}
+  t.setAttribute("font-size","13");t.setAttribute("font-weight","500");t.style.fill=t.style.fill?"var(--ink3)":"var(--ink2)";
+  t.querySelectorAll("tspan").forEach(function(sp){if(sp.getAttribute("font-weight")==="700"){sp.setAttribute("font-weight","500");sp.setAttribute("font-size","13");sp.style.fill="var(--ink)";sp.setAttribute("dx","2")}
+   if(sp.getAttribute("class")==="m"){sp.textContent=sp.textContent.replace(/^ · /,"  ");sp.setAttribute("font-family","Inter");sp.setAttribute("font-size","13");sp.setAttribute("font-weight","400");sp.setAttribute("dx","3");sp.style.fill="var(--ink3)"}});
+ });
+ var rs=[].slice.call(box.querySelectorAll("rect")).filter(function(r){return Math.abs(+r.getAttribute("x"))<1});
+ box.querySelectorAll('text[text-anchor="end"]').forEach(function(t){var y=+t.getAttribute("y")-4.5,r=rs.filter(function(r){var y0=+r.getAttribute("y"),h=+r.getAttribute("height");return y>=y0-1&&y<=y0+h+1})[0];if(!r)return;var h=+r.getAttribute("height");
+  t.remove();return;
+  t.setAttribute("x","16");t.setAttribute("text-anchor","start");
+  if(h>=20){t.setAttribute("class","");t.style.fill="#fff";t.querySelectorAll("tspan").forEach(function(sp){sp.style.fill="#fff"})}
+  else{t.setAttribute("y",String(+r.getAttribute("y")-6))}});
+ box.querySelectorAll("path[stroke-dasharray]").forEach(function(p){p.removeAttribute("stroke-dasharray");p.style.stroke="var(--ink)";p.setAttribute("stroke-width","1")});
+ box.querySelectorAll("path").forEach(function(p){if(p.style.fill==="var(--mut)")p.style.fill="var(--ink)"});
+ box.querySelectorAll("rect").forEach(function(r){r.setAttribute("rx","0")});
+ fixOver(box);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){fixOver(box)});
+}
+/* подпись, которая налезает на соседнюю в том же ряду (на узких экранах «Собеседование с руководителем»), идёт в две строки: название выше, число и процент ниже */
+function fixOver(box){var ts=[].slice.call(box.querySelectorAll('svg>text[text-anchor="start"]'));
+ ts.forEach(function(t){var y=+t.getAttribute("y"),x0=+t.getAttribute("x");if(t.getAttribute("data-two")){y+=15}
+  var nx=1e9;ts.forEach(function(o){var ox=+o.getAttribute("x"),oy=+o.getAttribute("y")+(o.getAttribute("data-two")?15:0);if(o!==t&&Math.abs(oy-y)<2&&ox>x0+1&&ox<nx)nx=ox});
+  var sp=t.querySelector('tspan[font-weight="500"]');if(!sp||nx===1e9)return;
+  var two=t.getAttribute("data-two");if(two){sp.removeAttribute("x");sp.removeAttribute("dy");t.setAttribute("y",String(y));t.removeAttribute("data-two")}
+  if(t.getComputedTextLength()>nx-x0-10){t.setAttribute("data-two","1");t.setAttribute("y",String(y-15));sp.setAttribute("x",String(x0));sp.setAttribute("dy","15");sp.removeAttribute("dx")}});}
+function names(o){return o.link?[o.a,o.b]:[o.a]}
+function lightNames(ns,onlyNodes){var box=$("#flow");box.classList.add("dim");flowEls.forEach(function(x){var on=x.link?(!onlyNodes&&(ns.indexOf(x.a)>=0||ns.indexOf(x.b)>=0)):ns.indexOf(x.a)>=0;x.el.classList.toggle("on",on)})}
+ /* выделение выбранного: лента — сама лента и её узлы; узел — узел, его входящие ленты и одноимённый этап снизу */
+function lightSel(o){var box=$("#flow");box.classList.add("dim");flowEls.forEach(function(x){var on=o.link?(x===o||(!x.link&&(x.a===o.a||x.a===o.b))):((!x.link&&x.a===o.a)||(x.link&&x.b===o.a));x.el.classList.toggle("on",on)});selTag(o)}
+/* ярлык выбранного прямо на рисунке */
+function selTag(o){var svg=$("#flow svg");if(!svg)return;var old=svg.querySelector("#selTag");if(old)old.remove();
+ var name=o.link?o.b:o.a,node=flowEls.filter(function(x){return !x.link&&x.a===name&&x.v===o.v})[0]||flowEls.filter(function(x){return !x.link&&x.a===name})[0],pct=node&&node.extra?(node.extra.match(/(\d+%)/)||[])[1]:"";
+ if(o.link&&srcNames.indexOf(o.a)>=0){name=o.a;node=null;pct=""}
+ if(!pct){var tot=0,base=null;if(srcNames.indexOf(name)>=0){flowEls.forEach(function(x){if(!x.link&&srcNames.indexOf(x.a)>=0)tot+=x.v});base=tot}else{var inl=flowEls.filter(function(x){return x.link&&x.b===name})[0];if(inl&&srcNames.indexOf(inl.a)<0){var pn=flowEls.filter(function(x){return !x.link&&x.a===inl.a})[0];base=pn?pn.v:null}}
+  if(base)pct=Math.round(o.v/base*100)+"%";node=null}
+ var bb=o.el.getBBox(),txt=(o.link?o.a+" → "+o.b:o.a)+" · "+o.v+(pct&&(!o.link||!node||node.v===o.v)?" · "+pct:""),NS="http://www.w3.org/2000/svg",g=document.createElementNS(NS,"g");g.id="selTag";g.setAttribute("pointer-events","none");
+ var t=document.createElementNS(NS,"text");t.textContent=txt;t.setAttribute("font-size","13");t.setAttribute("font-weight","500");t.setAttribute("fill","#fff");t.style.fill="#fff";t.style.fontFamily="var(--ft)";g.appendChild(t);svg.appendChild(g);
+ var tw=t.getComputedTextLength(),VW=svg.viewBox.baseVal.width,cx=bb.x+bb.width/2,x=Math.max(2,Math.min(VW-tw-18,cx-tw/2-8)),y=o.link?bb.y+bb.height/2-12:bb.y-30;if(y<2)y=bb.y+bb.height+6;
+ var r=document.createElementNS(NS,"rect");r.setAttribute("x",x);r.setAttribute("y",y);r.setAttribute("width",tw+16);r.setAttribute("height",24);r.setAttribute("fill","var(--ink)");g.insertBefore(r,t);t.setAttribute("x",x+8);t.setAttribute("y",y+16)}
+function hl(o){if(o.link){var box=$("#flow");box.classList.add("dim");flowEls.forEach(function(x){x.el.classList.toggle("on",x===o||(!x.link&&(x.a===o.a||x.a===o.b)))})}else lightNames([o.a])}
+function restore(){var box=$("#flow");if(FILTER){lightSel(FILTER.src)}else{var st=box.querySelector("#selTag");if(st)st.remove();box.classList.remove("dim");flowEls.forEach(function(x){x.el.classList.remove("on")})}}
+function setFilter(name,src){
+ var p=predFor(name);if(!p)return;
+ if(FILTER&&FILTER.src===src){clearFilter();return}
+ FILTER={name:name,pred:p,src:src};var n=CARDS.filter(p).length,lab=src.link?src.a+" → "+src.b:src.a;
+ var note=name==="Отсеяно ИИ"?"отсеянные ИИ в рис. 2 не входят":(src.v!==n?"на пути "+src.v+", в рис. 2 "+n+(srcNames.indexOf(name)>=0||name==="Найдено ИИ"?" — только отобранные":" — у "+Math.abs(src.v-n)+" нет полной карточки"):"");
+ $("#fbar").innerHTML='<span>Рис. 2 показывает: <b>'+esc(lab)+'</b> · '+n+' '+plural(n,"вакансия","вакансии","вакансий")+(note?' <span class="hint">('+esc(note)+')</span>':'')+'</span><button type="button" id="fclr">Сбросить</button>';
+ $("#fclr").onclick=clearFilter;restore();drawMx();
+}
+function clearFilter(){FILTER=null;$("#fbar").innerHTML='';restore();drawMx()}
+drawFlow();var lw=$("#flow").clientWidth;addEventListener("resize",function(){var w=$("#flow").clientWidth;if(Math.abs(w-lw)>8){lw=w;drawFlow()}});
+
+/* ================= 02 МАТРИЦА ================= */
+var CUTS=[["Площадка",function(c){return srcGroup(c.src)}],["Статус",function(c){return ST[sti(c.st)][1]}],["Сфера",function(c){return c.ind}],["Оценка",function(c){return c.s==null?"без оценки":c.s>=7?"7 и выше":c.s>=6?"6–7":c.s>=5?"5–6":"ниже 5"}]];
+var cut=0;
+$("#mxSeg").innerHTML=CUTS.map(function(c,i){return '<button type="button" aria-pressed="'+(i===0)+'" data-i="'+i+'">'+c[0]+'</button>'}).join("");
+$("#mxSeg").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;cut=+b.dataset.i;[].forEach.call(this.children,function(x){x.setAttribute("aria-pressed",x===b)});drawMx()});
+/* имя группы → имя узла на пути */
+function flowName(g){if(cut===0)return g;if(cut===1){return {"Ждут решения":"Ждут решения","Мимо":"Мимо","Снята":"Вакансия снята"}[g]||g}return null}
+function drawMx(){
+ var f=CUTS[cut][1],G={};CARDS.forEach(function(c){var g=f(c);(G[g]=G[g]||[]).push(c)});
+ var order=Object.keys(G);
+ if(cut===1)order.sort(function(a,b){return sti(G[a][0].st)-sti(G[b][0].st)});
+ else if(cut===3){var O=["7 и выше","6–7","5–6","ниже 5","без оценки"];order.sort(function(a,b){return O.indexOf(a)-O.indexOf(b)})}
+ else order.sort(function(a,b){return (a==="Остальные")-(b==="Остальные")||G[b].length-G[a].length});
+ var box=$("#mx");box.classList.toggle("f",!!FILTER);
+ box.innerHTML=order.map(function(g){var L=G[g].slice().sort(byFunnel),hit=FILTER?L.filter(FILTER.pred).length:null;
+  var tt=g==="Остальные"&&cut===0?(function(){var m={};L.forEach(function(c){m[c.src]=(m[c.src]||0)+1});return Object.keys(m).map(function(k){return k+" "+m[k]}).join(", ")})():"";
+  return '<div class="grp" data-g="'+esc(g)+'"><div class="gl">'+esc(g)+(tt?'<div style="font:400 11px/1.4 var(--ft);color:var(--ink3);margin-top:2px">'+esc(tt)+'</div>':'')+'</div><div class="sq">'+L.map(function(c){return '<i data-u="'+esc(c.u)+'" class="'+(FILTER&&FILTER.pred(c)?"hit":"")+'" style="background:'+scol(c.st)+'"></i>'}).join("")+'</div><div class="gn">'+(FILTER?hit+'<small>/'+L.length+'</small>':L.length)+'</div></div>'}).join("");
+ var used={};CARDS.forEach(function(c){used[sti(c.st)]=1});
+ $("#mxKey").innerHTML=ST.map(function(s,i){return (used[i]||(i>=1&&i<=6))?'<span><i style="background:'+s[2]+'"></i>'+s[1]+'</span>':""}).join("");
+ $("#l2").textContent=lede2();$("#h2").textContent=head2();
+}
+$("#mx").addEventListener("mouseover",function(e){var i=e.target.closest(".sq i");if(i){var c=BYU[i.dataset.u];if(c)showTip(e,cardTip(c));return}
+ var g=e.target.closest(".grp");if(g&&!FILTER){var n=flowName(g.dataset.g);if(n)lightNames([n],true);g.classList.add("hl")}});
+$("#mx").addEventListener("mousemove",function(e){if(e.target.closest(".sq i"))showTip(e,tip.innerHTML)});
+$("#mx").addEventListener("mouseout",function(e){var g=e.target.closest(".grp");if(e.target.closest(".sq i"))hideTip();if(g&&!g.contains(e.relatedTarget)){g.classList.remove("hl");restore()}});
+$("#mx").addEventListener("click",function(e){var i=e.target.closest(".sq i");if(i&&i.dataset.u)0});
+
+/* высота рис. 2 — по самому высокому разрезу, чтобы страница ниже не прыгала */
+function lockMx(){var box=$("#mx"),c0=cut,m=0,E=[$("#h2"),$("#l2")],H=[0,0];box.style.minHeight="";E.forEach(function(e){e.style.minHeight=""});for(cut=0;cut<CUTS.length;cut++){drawMx();window.TYP&&TYP($("#s2"));m=Math.max(m,box.offsetHeight);E.forEach(function(e,i){H[i]=Math.max(H[i],Math.ceil(e.getBoundingClientRect().height))})}cut=c0;box.style.minHeight=m+"px";E.forEach(function(e,i){e.style.minHeight=H[i]+"px"});drawMx()}
+lockMx();if(document.fonts)document.fonts.ready.then(lockMx);
+
+/* ================= 03 КАРТА, ВАРИАНТ 1 ================= */
+var m1mode=1,m1cell=null,mview=0;
+/* самая успешная клетка/зона: живой разговор (ответ HR и дальше) = 10 очков, отклик = 1; при равенстве — больше вакансий */
+function prog(m){return isAp(m)?(lvl(m)>=2&&m.st!=="Отказ"?10:1):0}
+function bestBy(key){var G={};MAP.forEach(function(m){if(!(m1mode?true:!m.st))return;var k=key(m);if(k==null||k<0)return;var g=G[k]||(G[k]={top:-1,nt:0,adv:0,n:0}),l=isAp(m)?lvl(m):-1;g.n++;if(l>=1)g.adv++;if(l>g.top){g.top=l;g.nt=1}else if(l===g.top&&l>=0)g.nt++});var b=null;Object.keys(G).forEach(function(k){var a=G[k],c=b==null?null:G[b];if(c==null||a.top>c.top||(a.top===c.top&&(a.nt>c.nt||(a.nt===c.nt&&(a.adv/a.n>c.adv/c.n||(a.adv/a.n===c.adv/c.n&&a.n>c.n))))))b=k});return b}
+function bestCell(){return bestBy(function(m){return m.p+"_"+m.k})}
+function bestZone(){var z=bestBy(function(m){return m.z});return z==null?-1:+z}
+m1cell=bestCell();
+function m3text(){$("#h3").textContent=insBy(7).v[0];
+ $("#m3lede").textContent=lede3();
+ $("#m1wrap").classList.toggle("off",!!mview);$("#ztwrap").classList.toggle("off",!mview);
+ if(mview){if(zOpen>=0)showZone(zOpen);else $("#m1List").innerHTML=""}else drawM1()}
+$("#mvSeg").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;mview=+b.dataset.v;[].forEach.call(this.children,function(x){x.setAttribute("aria-pressed",x===b)});m3text()});
+$("#m1Seg").innerHTML='<button type="button" aria-pressed="false" data-m="0">Ждут решения</button><button type="button" aria-pressed="true" data-m="1">Все решения</button>';
+$("#m1Seg").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;m1mode=+b.dataset.m;[].forEach.call(this.children,function(x){x.setAttribute("aria-pressed",x===b)});m1cell=bestCell();zOpen=bestZone();drawM1();drawZT();m3text()});
+function listHTML(title,L0,note){var L=L0.filter(function(c){return c.st!=="Мимо"}).sort(function(a,b){return sti(a.st)-sti(b.st)||(b.s||0)-(a.s||0)}),nm=L0.length-L.length;
+ return '<div class="h">'+esc(title)+'<span>'+L.length+' '+plural(L.length,"вакансия","вакансии","вакансий")+'</span></div>'+(L.length?'<table>'+L.map(function(c){return '<tr><td><i class="dot" style="background:'+scol(c.st)+'"></i></td><td>'+esc(c.co)+'<div style="color:var(--ink3);font-size:12px">'+esc(c.r)+'</div></td><td>'+esc(ST[sti(c.st)][1])+(c.s!=null?'<br>'+dec(c.s):'')+'</td></tr>'}).join("")+'</table>':'<div class="e">'+(nm?"Только «мимо»":(note||"Пусто"))+'</div>')+(nm?'<div class="e">И ещё '+nm+' «мимо»</div>':'')}
+/* единичный квадрат: 12 px на экране при любой ширине окна */
+function UK(el,VW){var w=el&&el.getBoundingClientRect().width;return w?Math.max(.5,Math.min(1.2,VW/w)):1}
+function drawM1(){
+ var L=MAP.filter(function(m){return m1mode?true:!m.st}),cw=124,ch=118,L0=46,T=6,per=6,o="";
+ var W=L0+cw*5+4,H=T+ch*5+52,k=Math.max(.5,Math.min(1.2,W/Math.min(670,$("#m1").getBoundingClientRect().width||670))),u=12*k,g=3*k;
+ o+='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Карта решений">';
+ /* сетка */
+ for(var k=5;k>=1;k--)for(var p=1;p<=5;p++){var x=L0+(p-1)*cw,y=T+(5-k)*ch;o+='<rect class="cell'+(m1cell===p+"_"+k?" on":"")+'" data-c="'+p+'_'+k+'" x="'+x+'" y="'+y+'" width="'+cw+'" height="'+ch+'"/>'}
+ for(var i=0;i<=5;i++){o+='<line x1="'+(L0+i*cw)+'" y1="'+T+'" x2="'+(L0+i*cw)+'" y2="'+(T+5*ch)+'" stroke="var(--rule)" stroke-width="1"/><line x1="'+L0+'" y1="'+(T+i*ch)+'" x2="'+(L0+5*cw)+'" y2="'+(T+i*ch)+'" stroke="var(--rule)" stroke-width="1"/>'}
+ /* зоны */
+ ZN.forEach(function(z){var x=L0+(z[1]-1)*cw+4,y=T+(5-z[4])*ch+4,w=(z[2]-z[1]+1)*cw-8,h=(z[4]-z[3]+1)*ch-8;
+  o+='<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="none" stroke="'+(z[6]===0?"var(--ink)":"var(--ink3)")+'" stroke-width="'+(z[6]===0?1.5:1)+'"'+(z[6]===2?' stroke-dasharray="3 3"':'')+' pointer-events="none"/>';
+  var ws=z[0].split(" "),ln=[],cur="",mc=Math.floor((w-16)/7);ws.forEach(function(t){var nx=cur?cur+" "+t:t;if(nx.length>mc&&cur){ln.push(cur);cur=t}else cur=nx});ln.push(cur);
+  ln=[ln.join(' ')];o+='<g class="zl" data-w="'+(w-16)+'" data-y="'+(y+h-9)+'">';ln.forEach(function(l,j){o+='<text x="'+(x+8)+'" y="'+(y+h-9-(ln.length-1-j)*13)+'" font-size="11" style="font-family:var(--ft)" fill="'+(z[6]===0?"var(--ink)":"var(--ink3)")+'" pointer-events="none">'+l+'</text>'});o+='</g>'});
+ /* квадраты */
+ var cells={};L.forEach(function(m){(cells[m.p+"_"+m.k]=cells[m.p+"_"+m.k]||[]).push(m)});
+ Object.keys(cells).forEach(function(key){var pk=key.split("_"),p=+pk[0],k=+pk[1],x0=L0+(p-1)*cw+14,y0=T+(5-k)*ch+14;
+  cells[key].sort(byFunnel).forEach(function(m,i){o+='<rect class="u" data-u="'+esc(m.u)+'" x="'+(x0+(i%per)*(u+g))+'" y="'+(y0+Math.floor(i/per)*(u+g))+'" width="'+u+'" height="'+u+'" style="fill:'+scol(m.st)+'"/>'})});
+ /* оси */
+ for(var p=1;p<=5;p++)o+='<text x="'+(L0+(p-.5)*cw)+'" y="'+(T+5*ch+18)+'" text-anchor="middle" font-size="11" font-family="Geist Mono" fill="var(--ink3)">'+p+'</text>';
+ for(var k=1;k<=5;k++)o+='<text x="'+(L0-12)+'" y="'+(T+(5-k)*ch+ch/2+4)+'" text-anchor="middle" font-size="11" font-family="Geist Mono" fill="var(--ink3)">'+k+'</text>';
+ o+='<text x="'+(L0+2.5*cw)+'" y="'+(T+5*ch+42)+'" text-anchor="middle" font-size="13" fill="var(--ink2)">Масштаб роли →</text><text transform="translate(12,'+(T+2.5*ch)+') rotate(-90)" text-anchor="middle" font-size="13" fill="var(--ink2)">Размер компании →</text></svg>';
+ $("#m1").innerHTML=o;zlFit();alignM3();placeM1List();
+ var used={};L.forEach(function(m){used[sti(m.st)]=1});
+ $("#m1Key").innerHTML=ST.map(function(s,i){return (used[i]||(i>=1&&i<=6))?'<span><i style="background:'+s[2]+'"></i>'+s[1]+'</span>':""}).join("")+'<span><i style="border:1.5px solid var(--ink);background:none"></i>Целевые зоны</span><span><i style="border:1px solid var(--ink3);background:none"></i>Пограничные зоны</span><span><i style="border:1px dashed var(--ink3);background:none"></i>Нецелевые зоны</span>';
+ if(m1cell){var pk=m1cell.split("_"),zi=zoneOf(+pk[0],+pk[1]);$("#m1List").innerHTML=listHTML("Роль "+pk[0]+", компания "+pk[1]+(zi>=0?" · «"+ZN[zi][0]+"»":""),cells[m1cell]||[],"В этой клетке вакансий нет")}
+ else $("#m1List").innerHTML="";
+}
+$("#m1").addEventListener("click",function(e){var c=e.target.closest(".cell"),u=e.target.closest(".u");if(u){var m=MAP.filter(function(x){return x.u===u.dataset.u})[0];if(m){m1cell=m.p+"_"+m.k;drawM1()}return}if(c){m1cell=m1cell===c.dataset.c?null:c.dataset.c;drawM1()}});
+$("#m1").addEventListener("mouseover",function(e){var u=e.target.closest(".u");if(u){var m=MAP.filter(function(x){return x.u===u.dataset.u})[0];if(m)showTip(e,cardTip(m))}});
+$("#m1").addEventListener("mousemove",function(e){if(e.target.closest(".u"))showTip(e,tip.innerHTML)});
+$("#m1").addEventListener("mouseout",function(e){if(e.target.closest(".u"))hideTip()});
+drawM1();
+
+/* ================= 04 КАРТА, ВАРИАНТ 2 ================= */
+var zOpen=bestZone();
+function drawZT(){
+ var Z=ZN.map(function(){return []});var MM=MAP.filter(function(m){return m1mode?true:!m.st});MM.forEach(function(m){if(m.z>=0)Z[m.z].push(m)});var tot=MM.length;
+ var h='<colgroup><col class="c1"><col class="c2"><col><col class="c4"></colgroup><thead><tr><th>Зона</th><th class="r">Вакансий</th><th>По статусам</th><th class="r">Откликов</th></tr></thead><tbody>';
+ ZN.forEach(function(z,i){var L=Z[i].slice().sort(byFunnel),a=L.filter(function(m){return isAp(m)}).length;
+  h+='<tr class="z t'+z[6]+(zOpen===i?" open":"")+'" data-i="'+i+'"><td><div class="zn">'+z[0]+'</div><div class="zd">'+z[5]+'</div></td><td class="r"><div class="num">'+L.length+'</div><div class="pc">'+(tot?Math.round(L.length/tot*100):0)+'%</div></td><td><div class="sq">'+L.map(function(m){return '<i data-u="'+esc(m.u)+'" style="background:'+scol(m.st)+'"></i>'}).join("")+'</div></td><td class="r"><div class="num">'+a+'</div><div class="pc">'+(L.length?Math.round(a/L.length*100)+"% зоны":"—")+'</div></td></tr>';
+});
+ $("#zt").innerHTML=h+'</tbody>';
+}
+$("#zt").addEventListener("click",function(e){if(e.target.closest("a"))return;var r=e.target.closest("tr.z");if(!r)return;var i=+r.dataset.i;zOpen=zOpen===i?-1:i;drawZT();if(zOpen>=0)showZone(zOpen);else $("#m1List").innerHTML=""});
+function defList(){var L=MAP.filter(function(m){return m.z===0&&(m1mode?true:!m.st)});$("#m1List").innerHTML=listHTML("Целевая зона «"+ZN[0][0]+"»",L,"В целевой зоне вакансий нет")}
+function showZone(i){var L=MAP.filter(function(m){return m.z===i&&(m1mode?true:!m.st)});$("#m1List").innerHTML=listHTML("«"+ZN[i][0]+"»",L,"В этой зоне вакансий нет")}
+$("#zt").addEventListener("mouseover",function(e){var u=e.target.closest(".sq i");if(u){var m=MAP.filter(function(x){return x.u===u.dataset.u})[0];if(m)showTip(e,cardTip(m))}});
+$("#zt").addEventListener("mousemove",function(e){if(e.target.closest(".sq i"))showTip(e,tip.innerHTML)});
+$("#zt").addEventListener("mouseout",function(e){if(e.target.closest(".sq i"))hideTip()});
+drawZT();m3text();
+function lockL3(){var e=$("#m3lede"),m0=m1mode,h=0;e.style.minHeight="";[0,1].forEach(function(k){m1mode=k;e.textContent=lede3();window.TYP&&TYP(e);h=Math.max(h,Math.ceil(e.getBoundingClientRect().height))});m1mode=m0;e.textContent=lede3();e.style.minHeight=h+"px"}
+lockL3();if(document.fonts)document.fonts.ready.then(lockL3);addEventListener("resize",lockL3);
+function lockStack(){var st=$(".stack");st.style.minHeight="";var h=Math.max($("#m1wrap").offsetHeight,$("#ztwrap").offsetHeight);st.style.minHeight=h+"px"}
+lockStack();addEventListener("resize",lockStack);
+
+/* ================= 00 ОБЗОР ================= */
+function mon(s){var d=new Date(s+"T00:00:00Z"),day=(d.getUTCDay()+6)%7;d.setUTCDate(d.getUTCDate()-day);return d.toISOString().slice(0,10)}
+function isoWk(s){var d=new Date(s+"T00:00:00Z");d.setUTCDate(d.getUTCDate()+3-((d.getUTCDay()+6)%7));var y=new Date(Date.UTC(d.getUTCFullYear(),0,4));return 1+Math.round(((d-y)/864e5-3+((y.getUTCDay()+6)%7))/7)}
+function nf(n){return Math.round(n).toLocaleString("ru-RU")}
+function CW(id){var e=$(id),w=e&&e.getBoundingClientRect().width;return Math.round(w||760)}
+function svgT(x,y,t,o){o=o||{};o.s=o.m?11:13;return '<text x="'+x+'" y="'+y+'"'+(o.a?' text-anchor="'+o.a+'"':'')+' font-size="'+(o.s||12)+'"'+(o.m?' font-family="Geist Mono"':'')+(o.w?' font-weight="'+o.w+'"':'')+' fill="'+(o.c||"var(--ink2)")+'">'+t+'</text>'}
+(function(){
+ var d0=days[0][0],d1=days[days.length-1][0],nD=Math.round((Date.parse(d1)-Date.parse(d0))/864e5)+1;
+ var nScr=CARDS.filter(function(c){return lvl(c)>=3&&c.st!=="Отказ"}).length,nIv=CARDS.filter(function(c){return lvl(c)>=4&&c.st!=="Отказ"}).length,nOf=CARDS.filter(function(c){return c.st==="Оффер"}).length;
+ /* прошлый поиск (прошлый год, со слов Алексея): 20 откликов → 7 разговоров → 2 собеседования → 1 оффер */
+ var PREV={apps:20,talks:7,iv:2,offer:1};
+ var perDay=Math.round(found/nD);
+ $("#h0").textContent=perDay+" "+plural(perDay,"новая вакансия","новые вакансии","новых вакансий")+" в день, и каждая уже разобрана";
+ $("#l0").textContent="За "+nD+" "+plural(nD,"день","дня","дней")+" система просмотрела "+nf(D.postsRead||0)+" "+plural(D.postsRead||0,"публикацию и вакансию","публикации и вакансии","публикаций и вакансий")+", нашла "+found+" "+plural(found,"вакансию","вакансии","вакансий")+" руководителя маркетинга, отобрала "+SEL+" и довела до отклика "+APn+".";
+ var K=[["Найдено",found,(D.seen?"из "+nf(D.seen.total)+" просмотренных":"за "+nD+" "+plural(nD,"день","дня","дней"))],["Отобрано",SEL,pc(SEL,found)+" найденного"],["Откликов",APn,pc(APn,SEL)+" отобранного"],["Ответов работодателей",ANS,pc(ANS,APn)+" откликов"]];
+ $("#kpi").innerHTML=K.map(function(k){return '<div><b>'+k[1]+'</b><span>'+k[0]+'</span><em>'+k[2]+'</em></div>'}).join("");
+})();
+
+/* ================= 04 ДИНАМИКА ПО НЕДЕЛЯМ ================= */
+var WK=(function(){
+ var k0=mon(D.start||days[0][0]),W={};function w(k){return W[k]=W[k]||{f:0,s:0,a:0,v:0,h:0,c:0,i:0,o:0,r:0}}
+ days.forEach(function(d){var x=w(mon(d[0]));x.f+=d[1];x.s+=d[2]});
+ (D.wkapps||[]).forEach(function(a){var k=mon(a[0]);if(k<k0)return;var l=a[1]==="Отказ"?(a[2]&&LVL[a[2]]!=null?LVL[a[2]]:1):LVL[a[1]];if(l==null)return;var x=w(k);x.a++;if(l>=1)x.v++;if(l>=2)x.h++;if(l>=3)x.c++;if(l>=4)x.i++;if(l>=5)x.o++;if(a[1]==="Отказ")x.r++});
+ /* события: этап стоит на неделе, когда он случился (D.wkev: [отклик,просмотр,ответ,скрининг,собес,оффер,отказ]); без даты этап никуда не ставится */
+ var WE={};function we(k){return WE[k]=WE[k]||{a:0,v:0,h:0,c:0,i:0,o:0,r:0}}
+ if(D.wkev)D.wkev.forEach(function(e){["a","v","h","c","i","o","r"].forEach(function(m,j){var d=e[j];if(!d)return;var k=mon(d);if(k<k0)return;w(k);we(k)[m]++})});
+
+ var ks=Object.keys(W).sort().slice(-8);return {ks:ks,W:W,WE:WE}})();
+var WROWS=[["Найдено","f",null,"var(--n-gray)"],["Отобрано","s","f","var(--n-green)"],["Откликов","a","s","var(--n-blue)"],["Просмотрено","v","a","var(--n-purple)"],["Ответ HR","h","v","var(--n-pink)"],["Скрининг HR","c","h","var(--n-yellow)"],["Собеседование с руководителем","i","c","var(--n-orange)"],["Оффер","o","i","var(--n-red)"],["Отказов","r","a","var(--st-otkaz)"]];
+var wkMode=0,WKRNG=null;
+/* таблица квадратов: строка — этап, колонка — период; площадь квадрата — значение, рамка — максимум строки (или 100% в долях) */
+function sqTable(cols,rows,opt){
+ opt=opt||{};var M=(opt.vw||760)<520,TP=M?22:0,n=cols.length,LW=M?0:132,RW=opt.delta?64:0,VW=opt.vw||760,cw=Math.min((VW-LW-RW)/n,opt.maxCw||1e9),cs=Math.min(cw-14,opt.cs||46),RH=cs+42+TP,TH=34,VH=TH+RH*rows.length+6,o='<svg viewBox="0 0 '+VW+' '+VH+'" role="img" aria-label="'+(opt.label||"")+'" style="display:block;width:100%;height:auto">';
+ cols.forEach(function(c,i){var x=LW+i*cw;if(M){c=c.slice();c[1]=String(c[1]).replace(/ · идёт$/,"");if(cw<48)c[0]=String(c[0]).split(".")[0]}o+=svgT(x,13,c[0],{m:1,s:10.5,c:c[2]?"var(--ink3)":"var(--ink)"})+svgT(x,26,c[1],{m:1,s:10,c:"var(--ink3)"})});
+ var ia=-1;for(var q=n-1;q>=0;q--)if(!cols[q][3]){ia=q;break}
+ if(RW)o+=svgT(VW,13,ia>=1?String(cols[ia][0]).replace(/^НЕД(ЕЛЯ|\.)\s*/,"")+" к "+String(cols[ia-1][0]).replace(/^НЕД(ЕЛЯ|\.)\s*/,""):"ИЗМ.",{m:1,s:10.5,a:"end",c:"var(--ink3)"});
+ if(RW&&ia>=1&&cols[ia][2])o+=svgT(VW,26,"идёт",{m:1,s:10,a:"end",c:"var(--ink3)"});
+ rows.forEach(function(r,j){var y=TH+j*RH,vals=r.vals,mx=r.share?1:Math.max.apply(null,vals.map(function(v){return v||0}).concat([1e-9]));
+  o+='<line x1="0" x2="'+VW+'" y1="'+y+'" y2="'+y+'" stroke="var(--rule)"/>'+svgT(0,y+20,r.name,{s:13,w:500,c:"var(--ink)"});
+  if(r.sub&&!M)o+=svgT(0,y+36,r.sub,{m:1,s:10,c:"var(--ink3)"});
+  vals.forEach(function(v,i){var x=LW+i*cw,y0=y+10+TP;
+   if(v==null){o+=svgT(x,y0+cs+15,"—",{s:12,c:"var(--ink3)"});return}
+   var sd=v>0?Math.max(3,cs*Math.sqrt(Math.min(1,v/mx))):0;
+   var fc=cols[i][3],RG=fc&&!r.share&&r.rng;if(RG&&sd){o+='<rect x="'+(x+.75)+'" y="'+(y0+cs-sd+.75)+'" width="'+(sd-1.5)+'" height="'+(sd-1.5)+'" style="fill:none;stroke:'+r.col+';stroke-width:1.5;stroke-dasharray:3 2"><title>'+esc(r.name+" · прогноз ≈"+Math.round(v)+(RG[0]!==RG[1]?", вероятно от "+RG[0]+" до "+RG[1]:""))+'</title></rect>';sd=0}if(sd)o+='<rect x="'+(fc?x+.5:x)+'" y="'+(y0+cs-sd+(fc?.5:0))+'" width="'+(fc?sd-1:sd)+'" height="'+(fc?sd-1:sd)+'" style="'+(fc?'fill:none;stroke:'+r.col+';stroke-width:1.5;stroke-dasharray:3 2':'fill:'+r.col)+'"><title>'+esc(r.name+" · "+cols[i][0].toLowerCase()+": "+(fc&&r.txt!=null?"прогноз «"+r.txt+"»":r.share?Math.round(v*100)+"%"+(fc&&r.srng?", вероятно от "+r.srng[0]+" до "+r.srng[1]+"%":""):v))+'</title></rect>';
+   var rg=fc&&!r.share&&r.rng;o+=svgT(x,y0+cs+15,(fc&&r.txt!=null)?r.txt:(fc?"≈":"")+(r.share?Math.round(v*100)+"%":nf(fc?Math.round(v):v)),{s:12.5,w:fc?400:600,c:fc?"var(--ink3)":"var(--ink)"})});
+  if(RW&&ia>=1){var A=vals[ia],B=vals[ia-1];if(A!=null&&B!=null){var dl=r.share?Math.round((A-B)*100):(B?Math.round((A-B)/B*100):null),tx=dl==null?"—":(dl>0?"+":dl<0?"−":"±")+Math.abs(dl)+(r.share?" п.":"%");
+   o+=svgT(VW,y+10+TP+cs+15,tx,{m:1,s:11,a:"end",c:"var(--ink2)"})}}});
+ return o+'</svg>'}
+/* ===== 25.12 · ПРОГНОЗ НА СЛЕДУЮЩУЮ НЕДЕЛЮ (рис. 4, обе вкладки) =====
+ Правило, которое можно пересчитать руками (по каждому этапу формула в «Изменениях» Notion, v1.229):
+ · отобрано и найдено: средняя за последний рабочий день × число рабочих дней недели + средняя за нерабочий × число нерабочих (по последним 7 полным дням, сегодняшний неполный день не берётся);
+ · отклики: (ждущие решения + новые отобранные) × доля, с которой ты откликаешься при такой оценке (7 и выше, 6–7, ниже 6);
+ · просмотры, ответы HR, отказы: уже отправленные, которые ждут (шанс по дням ожидания), плюс новые отклики недели; доля перехода = наши случаи + прошлый поиск с половинным весом (20 → 16 → 7 → 2 → 1, отказов 4), поправка на рабочие дни недели;
+ · пока у перехода меньше 10 случаев (скрининг, собеседование, оффер) считается просто: ответы HR × обычная доля, показ целым диапазоном «0–1», без дробей;
+ · диапазон: 10–90% из 3000 розыгрышей по тем же числам (генератор с фиксированным зерном, цифра на странице не скачет).
+ Допущения (каждое отдельно):
+ A1. нерабочий день для отбора равен нашим выходным (по последним 7 дням);
+ A2. для просмотров, ответов и отказов нерабочий день даёт столько же от рабочего, сколько выходной даёт отбору (своих данных по ответам работодателей в праздники нет);
+ A3. решения по карточкам ты принимаешь в праздники как обычно;
+ A4. доля откликов считается по всему времени, группы оценки: 7 и выше, 6–7, ниже 6;
+ A5. порог «меньше 10 случаев → считать просто» выбран координатором 25.12.
+ Календарь нерабочих дней: постановление Правительства РФ от 17.09.2026 № 1187 (2027 год: ppt.ru, сверено с новостью 25.12; сам текст не открывался) и каникулы 31.12.2026–10.01.2027 (pnp.ru). Новый год и перенос выходных дальше вписываются сюда же. */
+var OFFDAYS=[["2026-12-31","2027-01-10"],["2027-02-21","2027-02-23"],["2027-03-06","2027-03-08"],["2027-05-01","2027-05-03"],["2027-05-08","2027-05-10"],["2027-06-12","2027-06-14"],["2027-11-04","2027-11-07"],["2027-12-31","2027-12-31"]];
+function isOff(iso){var g=new Date(iso+"T00:00:00Z").getUTCDay();if(g===0||g===6)return true;for(var i=0;i<OFFDAYS.length;i++)if(iso>=OFFDAYS[i][0]&&iso<=OFFDAYS[i][1])return true;return false}
+var FCMIN=10,FCPRI={v:[16,20],h:[7,16],o:[1,2],r:[4,20]},FCCACHE={};
+function fcWeek(k0){
+ var today=D.today||days[days.length-1][0],T=Date.parse(today),DAY=864e5,iso=function(t){return new Date(t).toISOString().slice(0,10)};
+ var sig=[today,days.length,(D.wkev||[]).length,(D.cards||[]).length,k0,days.slice(-3).join("|")].join("/");if(FCCACHE[sig])return FCCACHE[sig];
+ var seed=1234567;function rnd(){seed|=0;seed=seed+0x6D2B79F5|0;var t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}
+ function rnorm(){var u=rnd()||1e-9,v=rnd();return Math.sqrt(-2*Math.log(u))*Math.cos(6.283185307*v)}
+ function rgam(a){if(a<1)return rgam(a+1)*Math.pow(rnd()||1e-9,1/a);var d=a-1/3,c=1/Math.sqrt(9*d);for(;;){var x=rnorm(),v=1+c*x;if(v<=0)continue;v=v*v*v;var u=rnd();if(u<1-.0331*x*x*x*x||Math.log(u)<.5*x*x+d*(1-v+Math.log(v)))return d*v}}
+ function rbeta(a,b){var x=rgam(a),y=rgam(b);return x/(x+y)}
+ function rbin(n,p){var c=0;for(var i=0;i<n;i++)if(rnd()<p)c++;return c}
+ function rpois(l){if(l<=0)return 0;if(l>30)return Math.max(0,Math.round(l+Math.sqrt(l)*rnorm()));var L=Math.exp(-l),k=0,p=1;do{k++;p*=rnd()}while(p>L);return k-1}
+ function pick(a,n){var s=0;for(var i=0;i<n;i++)s+=a[Math.floor(rnd()*a.length)];return s}
+ function mean(a){return a.length?a.reduce(function(t,x){return t+x},0)/a.length:0}
+ function pct(a,q){a=a.slice().sort(function(x,y){return x-y});var i=(a.length-1)*q,l=Math.floor(i),h=Math.ceil(i);return a[l]+(a[h]-a[l])*(i-l)}
+ /* неделя прогноза: сколько в ней рабочих и нерабочих дней */
+ var nW=0,nO=0;for(var q=0;q<7;q++){if(isOff(iso(Date.parse(k0)+q*DAY)))nO++;else nW++}
+ /* темп последних 7 полных дней: рабочие и нерабочие отдельно */
+ var L7=days.filter(function(d){var t=Date.parse(d[0]);return t<T&&t>=T-7*DAY});
+ function rates(ix){var w=[],o=[];L7.forEach(function(d){(isOff(d[0])?o:w).push(d[ix])});return {w:w,o:o}}
+ var Rs=rates(2),Rf=rates(1),mwS=mean(Rs.w),moS=Rs.o.length?mean(Rs.o):mwS*.13,rho=mwS?moS/mwS:.13;
+ var fE=Math.min(1,(nW+rho*nO)/(5+2*rho));
+ /* отклики: даты стадий */
+ var AP=(D.wkev||[]).map(function(e,i){var o={a:e[0],v:e[1],h:e[2],c:e[3],i:e[4],o:e[5],r:e[6]},st=(D.wkapps&&D.wkapps[i]||[])[1];o.closed=(st==="Мимо"||st==="Вакансия снята");return o});
+ function has(a,ks){return ks.split("").some(function(k){return !!a[k]})}
+ var tot={a:0,v:0,h:0,c:0,i:0,o:0,r:0};
+ AP.forEach(function(a){tot.a++;if(has(a,"vhcio")||a.r)tot.v++;if(has(a,"hcio"))tot.h++;if(has(a,"cio"))tot.c++;if(has(a,"io"))tot.i++;if(a.o)tot.o++;if(a.r)tot.r++});
+ var S={v:[tot.v,tot.a],h:[tot.h,tot.v],c:[tot.c,tot.h],i:[tot.i,tot.c],o:[tot.o,tot.i],r:[tot.r,tot.a]};
+ function succ(kk){var s=S[kk],p=FCPRI[kk]||[0,0];return [s[0]+.5*p[0],s[1]+.5*p[1]]}
+ function pPt(kk){var x=succ(kk);return x[1]?x[0]/x[1]:0}
+ function pDraw(kk){var x=succ(kk);return rbeta(x[0]+.5,Math.max(0,x[1]-x[0])+.5)}
+ /* задержки между этапами (дни) */
+ function dd(a,b){return Math.max(0,Math.round((Date.parse(b)-Date.parse(a))/DAY))}
+ function lagList(kk,prev){var o=[];AP.forEach(function(a){if(a[kk]){var p=null;for(var j=0;j<prev.length;j++)if(a[prev[j]]){p=a[prev[j]];break}o.push(dd(p||a.a,a[kk]))}});return o}
+ var LG={v:lagList("v",["a"]),h:lagList("h",["v","a"]),c:lagList("c",["h","v","a"]),i:lagList("i",["c","h","v","a"]),r:lagList("r",["a"])};
+ var LGA={};["v","h","c","i","r"].forEach(function(kk){LGA[kk]=[];AP.forEach(function(a){if(a[kk])LGA[kk].push(dd(a.a,a[kk]))})});
+ function F(list,L){return list.length?list.filter(function(y){return y<=L}).length/list.length:.5}
+ function pcond(p,list,a){var f0=F(list,a),f7=F(list,a+7);return p*(f7-f0)/Math.max(1e-9,1-p*f0)}
+ function newT(list){var s=0;for(var o=0;o<7;o++)s+=F(list,6-o);return s/7}
+ /* ждущие отправленные отклики и их возраст */
+ var WT={v:[],h:[]};
+ AP.forEach(function(a){if(a.r||a.closed||a.o||a.i||a.c||a.h)return;if(a.v)WT.h.push([dd(a.v,today),dd(a.a,today)]);else WT.v.push(dd(a.a,today))});
+ /* карточки: группы оценки, ждущие решения, доля откликов */
+ var CS=(D.cards||[]).filter(function(c){return c[3]!=="Вакансия снята"});
+ var APPL={"Отправлено":1,"Просмотрено":1,"Ответ HR":1,"Скрининг HR":1,"Собеседование с руководителем":1,"Оффер":1,"Отказ":1};
+ function grp(s){return s==null?"<6":(s>=7?"7+":s>=6?"6-7":"<6")}
+ var G={"7+":[0,0,0],"6-7":[0,0,0],"<6":[0,0,0]},MIX={"7+":0,"6-7":0,"<6":0},mixN=0,dl=[];
+ CS.forEach(function(c){var g=grp(c[8]),sent=!!c[13]||!!APPL[c[3]];
+  if(c[3]!==""){G[g][1]++;if(sent)G[g][0]++}else G[g][2]++;
+  if(c[15]&&Date.parse(c[15])>=T-13*DAY){MIX[g]++;mixN++}
+  var de=c[13]||c[14];if(c[15]&&de)dl.push(dd(c[15],de))});
+ var phiW=dl.length?F(dl,7):.85,phiN=dl.length?newT(dl):.7;
+ var out={pt:{},lo:{},hi:{},txt:{},shr:{},shtxt:{},meta:{nW:nW,nO:nO,fE:fE,tot:tot,n:{v:tot.a,h:tot.v,c:tot.h,i:tot.c,o:tot.i,r:tot.a},rho:rho,G:G,wait:WT}};
+ function offsum(m){var t=0;for(var j=0;j<nO;j++)t+=rpois(m);return t}
+ function once(point){
+  var res={};
+  var s=point?nW*mwS+nO*moS:pick(Rs.w.length?Rs.w:[0],nW)+offsum(moS);
+  var f=point?nW*mean(Rf.w)+nO*(Rf.o.length?mean(Rf.o):mean(Rf.w)*.13):pick(Rf.w.length?Rf.w:[0],nW)+offsum(Rf.o.length?mean(Rf.o):mean(Rf.w)*.13);
+  res.s=s;res.f=f;
+  var a=0;["7+","6-7","<6"].forEach(function(g){var nn=mixN?s*MIX[g]/mixN:s/3,n_=G[g][1],pg=n_?G[g][0]/n_:0;
+   if(point)a+=(G[g][2]*phiW+nn*phiN)*pg;else{var pb=rbeta(G[g][0]+.5,n_-G[g][0]+.5);a+=rbin(rbin(G[g][2],phiW)+rbin(Math.round(nn),phiN),pb)}});
+  res.a=a;
+  var pp={};["v","h","r"].forEach(function(kk){pp[kk]=point?pPt(kk):pDraw(kk)});
+  var ph=pp.h,Pa={v:pp.v,h:pp.v*pp.h},ev={v:0,h:0,r:0};
+  /* ждущие: «не просмотрено» ждёт просмотра и отказа; «просмотрено без ответа» ждёт ответа и отказа */
+  WT.v.forEach(function(age){var q1=fE*pcond(pp.v,LG.v,age),q2=fE*pcond(pp.r,LG.r,age);if(point){ev.v+=q1;ev.r+=q2}else{if(rnd()<q1)ev.v++;if(rnd()<q2)ev.r++}});
+  WT.h.forEach(function(ag){var q1=fE*pcond(pp.h,LG.h,ag[0]),q2=fE*pcond(pp.r,LG.r,ag[1]);if(point){ev.h+=q1;ev.r+=q2}else{if(rnd()<q1)ev.h++;if(rnd()<q2)ev.r++}});
+  /* новые отклики недели: вероятность дойти до этапа × доля случаев в ту же неделю × рабочие дни */
+  var nTv=Pa.v*newT(LGA.v)*fE,nTh=Pa.h*newT(LGA.h)*fE,nTr=pp.r*newT(LGA.r)*fE;
+  if(point){ev.v+=a*nTv;ev.h+=a*nTh;ev.r+=a*nTr}else{var na=Math.round(a);ev.v+=rbin(na,nTv);ev.h+=rbin(na,nTh);ev.r+=rbin(na,nTr)}
+  res.v=ev.v;res.h=ev.h;res.r=ev.r;
+  /* поздние этапы: просто, ответы HR × обычная доля (наши случаи, без прошлого поиска) */
+  var sc=S.c[1]?S.c[0]/S.c[1]:0,si=S.i[1]?S.i[0]/S.i[1]:0,so=S.o[1]?S.o[0]/S.o[1]:0;
+  if(point){res.c=res.h*sc;res.i=res.c*si;res.o=res.i*so}else{res.c=rbin(Math.round(res.h),sc);res.i=rbin(res.c,si);res.o=rbin(res.i,so)}
+  return res}
+ var P=once(true),N=3000,SM=[];for(var t=0;t<N;t++)SM.push(once(false));
+ ["f","s","a","v","h","c","i","o","r"].forEach(function(kk){var col=SM.map(function(x){return x[kk]});out.pt[kk]=P[kk];out.lo[kk]=pct(col,.1);out.hi[kk]=pct(col,.9)});
+ /* малые числа: меньше FCMIN случаев у перехода → простой показ целым диапазоном */
+ var small={c:S.c[1]<FCMIN,i:S.i[1]<FCMIN,o:S.o[1]<FCMIN};out.small=small;
+ ["c","i","o"].forEach(function(kk){if(small[kk]){var lo=Math.floor(out.lo[kk]),hi=Math.max(1,Math.ceil(out.hi[kk]));out.txt[kk]=lo>=hi?String(hi):lo+"–"+hi}});
+ /* доли для вкладки «Доля от этапа»: отношение прогнозных чисел; у малых переходов диапазон доли из тех же случаев */
+ var PAR={s:"f",a:"s",v:"a",h:"v",c:"h",i:"c",o:"i",r:"a"};
+ Object.keys(PAR).forEach(function(kk){var par=PAR[kk],col=[];SM.forEach(function(x){if(x[par]>0)col.push(x[kk]/x[par])});
+  out.shr[kk]=out.pt[par]>0?out.pt[kk]/out.pt[par]:null;if(col.length){out.shr[kk+"_lo"]=pct(col,.1);out.shr[kk+"_hi"]=pct(col,.9)}});
+ ["c","i","o"].forEach(function(kk){if(small[kk]){var n=S[kk][1],s_=S[kk][0],col=[];for(var t=0;t<N;t++)col.push(rbeta(s_+.5,n-s_+.5));var lo=Math.round(pct(col,.1)*20)*5,hi=Math.round(pct(col,.9)*20)*5;out.shtxt[kk]=lo+"–"+hi+"%"}});
+ out.meta.S=S;out.meta.mw={s:mwS,mo:moS};
+ FCCACHE[sig]=out;return out}
+
+function drawWK(){
+ var ks=WK.ks,W=WK.W,n=ks.length,today=D.today||days[days.length-1][0];
+ var cols=ks.map(function(k){var e=new Date(Date.parse(k)+6*864e5).toISOString().slice(0,10),part=e>today;var nr=innerWidth<700,sm=k.slice(5,7)===e.slice(5,7);return [(nr?"НЕД. ":"НЕДЕЛЯ ")+isoWk(k),(nr&&sm?String(+k.slice(8)):fd(k))+"–"+fd(e)+(part?(nr?"":" · идёт"):""),part]});
+ /* прогноз: правило и допущения — в блоке FCST выше; те же числа берёт подпись и текст рядом */
+ var nk=new Date(Date.parse(ks[n-1])+7*864e5).toISOString().slice(0,10),FC=fcWeek(nk),FCv=FC.pt,RNG={};
+ ["f","s","a","v","h","c","i","o","r"].forEach(function(m){RNG[m]=[Math.round(FC.lo[m]),Math.round(FC.hi[m])]});WKRNG={r:RNG,wk:isoWk(nk),fc:FC};
+ cols.push([(innerWidth<700?"НЕД. ":"НЕДЕЛЯ ")+isoWk(nk),"прогноз",1,1]);
+ function ev(k){var x=W[k],e=WK.WE[k]||{};return {f:x.f,s:x.s,a:e.a||0,v:e.v||0,h:e.h||0,c:e.c||0,i:e.i||0,o:e.o||0,r:e.r||0}}
+ var rows=WROWS.filter(function(r){return !(wkMode&&!r[2])}).map(function(r){return {name:r[0],col:r[3],share:!!(wkMode&&r[2]),sub:wkMode&&r[2]?"от «"+WROWS.filter(function(q){return q[1]===r[2]})[0][0].toLowerCase()+"»":"",rng:(!wkMode&&FC.txt[r[1]]==null)?RNG[r[1]]:null,txt:wkMode?(r[2]?FC.shtxt[r[1]]:null):FC.txt[r[1]],srng:wkMode&&r[2]&&FC.shr[r[1]+"_lo"]!=null&&(FC.shr[r[1]+"_hi"]-FC.shr[r[1]+"_lo"])<.95?[Math.round(FC.shr[r[1]+"_lo"]*100),Math.round(FC.shr[r[1]+"_hi"]*100)]:null,vals:ks.map(function(k){return ev(k)}).concat([FCv]).map(function(x){return wkMode&&r[2]?(x[r[2]]?x[r[1]]/x[r[2]]:null):x[r[1]]})}});
+ $("#wk").innerHTML=sqTable(cols,rows,{delta:1,cs:56,maxCw:160,vw:CW("#wk"),label:"Динамика по неделям"});
+}
+(function(){
+ drawWK();function rg(a){return a[0]===a[1]?String(a[0]):a[0]+"–"+a[1]}
+ var o=insBy(4);$("#h4").textContent=o?o.v[0]:"Неделя "+isoWk(WK.ks[WK.ks.length-1]);
+ var ks=WK.ks,W=WK.W,n=ks.length;if(n<2){$("#l4").textContent="";return}
+ var a=W[ks[n-1]],b=W[ks[n-2]],worst=null;
+ [["отбора","s","f"],["откликов","a","s"],["просмотров","v","a"],["ответов HR","h","v"]].forEach(function(r){if(!a[r[2]]||!b[r[2]])return;var d=a[r[1]]/a[r[2]]-b[r[1]]/b[r[2]];if(worst==null||d<worst[1])worst=[r,d,a[r[1]]/a[r[2]],b[r[1]]/b[r[2]]]});
+ var pa=b.f?b.s/b.f:0,pb=a.f?a.s/a.f:0,dn=pb<pa-.03,up=pb>pa+.03;
+ $("#l4").textContent=(dn?"Доля подходящих снизилась с "+Math.round(pa*100)+"% до "+Math.round(pb*100)+"%.":up?"Доля подходящих выросла с "+Math.round(pa*100)+"% до "+Math.round(pb*100)+"%: при том же широком сборе источники принесли больше нужного.":"Доля отобранного держится около "+Math.round(pb*100)+"%: поиск растёт вместе с отбором.")+" Неделя "+isoWk(ks[n-1])+" ещё идёт."+"";
+ $("#f4").textContent=WKRNG?(function(){var F=WKRNG.fc,R=WKRNG.r,ap=function(m){return "около "+Math.round(F.pt[m])+" ("+rg(R[m])+")"};return "На неделе "+WKRNG.wk+(F.meta.nW<5?" ("+F.meta.nW+" "+plural(F.meta.nW,"рабочий день","рабочих дня","рабочих дней")+" из 7)":"")+" ожидается "+rg(R.f)+" "+plural(R.f[1],"вакансия","вакансии","вакансий")+", из них "+ap("s")+" подходящих и "+ap("a")+" "+plural(Math.round(F.pt.a),"отклик","отклика","откликов")+"."})():"";
+})();
+$("#wkSeg").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;wkMode=+b.dataset.m;[].forEach.call(this.children,function(x){x.setAttribute("aria-pressed",x===b)});drawWK()});
+function lockWK(){var el=$("#wk"),m0=wkMode,m=0;el.style.minHeight="";[0,1].forEach(function(k){wkMode=k;drawWK();m=Math.max(m,Math.ceil(el.getBoundingClientRect().height))});el.style.minHeight="";wkMode=m0;drawWK()}
+lockWK();if(document.fonts)document.fonts.ready.then(lockWK);
+
+/* ================= 05 ПОСЛЕДНИЕ ДЕСЯТЬ ДНЕЙ ================= */
+(function(){
+ var L=days.slice(-10),DEC={};(D.decisions||[]).forEach(function(d){DEC[d[0]]=d});
+ var cols=L.map(function(d){var dt=new Date(d[0]+"T00:00:00Z");return [fd(d[0]),["вс","пн","вт","ср","чт","пт","сб"][dt.getUTCDay()],0]});
+ var rows=[{name:"Найдено",col:"color-mix(in srgb,var(--ink) 30%,var(--paper))",vals:L.map(function(d){return d[1]})},{name:"Отобрано",col:"var(--n-green)",vals:L.map(function(d){return d[2]})},
+  {name:"Откликов",col:"var(--n-blue)",vals:L.map(function(d){return (DEC[d[0]]||[0,0,0])[1]})},{name:"Мимо",col:"var(--drop)",vals:L.map(function(d){return (DEC[d[0]]||[0,0,0])[2]})}];
+ $("#days").innerHTML=sqTable(cols,rows,{cs:44,vw:CW("#days"),label:"Последние десять дней"});
+ $("#daysKey").innerHTML="";
+ var f=0,s=0,a=0,m=0;L.forEach(function(d){f+=d[1];s+=d[2];var x=DEC[d[0]];if(x){a+=x[1];m+=x[2]}});
+ var h=Math.floor(L.length/2),s1=L.slice(-h).reduce(function(t,d){return t+d[2]},0),s0=L.slice(0,L.length-h).reduce(function(t,d){return t+d[2]},0);
+ var dd=Math.round((s1-s0)/Math.max(1,s0)*100);
+ $("#h5").textContent=dd<=-10?"Отбор строже: "+s1+" "+plural(s1,"вакансия","вакансии","вакансий")+" за последние "+h+" дней против "+s0+" до них":Math.abs(dd)<10?"Поток отобранных ровный: "+s1+" за последние "+h+" дней против "+s0+" до них":"Отобранных за последние "+h+" дней "+(dd<0?"меньше":"больше")+" на "+share(Math.abs(s1-s0),Math.max(s0,1)).replace("пятая часть","пятую часть").replace("четверть","четверть").replace("треть","треть")+": "+s1+" против "+s0;
+ $("#l5").textContent=(a+m>=s?"Решения не отстают от поиска: за десять дней отобрано "+s+", а решений принято "+(a+m)+", очередь не копится.":"Решения отстают от поиска: за десять дней отобрано "+s+", а решений принято "+(a+m)+", очередь растёт.")+" Но отклик среди решений — "+(a+m?share(a,a+m):"0")+" ("+a+" из "+(a+m)+").";
+})();
+
+/* ================= 06 ПОЧЕМУ «МИМО» ================= */
+(function(){
+ var W={},all=(D.why||[]).length;(D.why||[]).forEach(function(w){W[w[1]]=(W[w[1]]||0)+1});
+ var ks=Object.keys(W).sort(function(a,b){return (a==="Другое")-(b==="Другое")||W[b]-W[a]}),mx=W[ks[0]]||1;
+ $("#why").innerHTML='<div class="bars">'+ks.map(function(k,i){return '<div class="br"><span>'+esc(k)+'</span><div><i style="width:'+(W[k]/mx*100)+'%;background:'+(i===0?"var(--ink)":k==="Другое"?"color-mix(in srgb,var(--drop) 60%,var(--paper))":"var(--drop)")+'"></i></div><b>'+W[k]+'</b><small>'+pc(W[k],all)+'</small></div>'}).join("")+'</div>';
+ $("#cap6").textContent="Все решения «мимо» по причинам, "+all+" "+plural(all,"решение","решения","решений")+".";
+ var o=insBy(5);$("#h6").textContent=o?o.v[0]:"Причины «мимо»";
+ var top=ks.filter(function(k){return k!=="Другое"}).slice(0,3);
+ var t0=top[0],mon=W["Низкая компенсация"]||0,sum3=top.reduce(function(t,k){return t+W[k]},0);
+ $("#l6").textContent=(t0==="Не мой продукт"&&mon?"Чаще всего отказ — из-за продукта ("+pc(W[t0],all)+"), а не из-за денег ("+pc(mon,all)+"). Продукт ИИ при отборе пока не оценивает, поэтому такие вакансии доходят до ручной проверки.":"Чаще всего отказ — "+(WHYH[t0]?WHYH[t0][1]:"«"+t0+"»")+" ("+pc(W[t0],all)+").")+" Три главные причины вместе дают "+pc(sum3,all)+" «мимо»: если отбор научится их узнавать, ручных отказов станет заметно меньше.";
+})();
+
+/* ================= 07 ОТКЛИК РЫНКА ================= */
+function drawTL(){
+ var R=CARDS.filter(function(c){return c.sent&&isAp(c)}).sort(function(a,b){return a.sent<b.sent?1:a.sent>b.sent?-1:0});
+ var today=D.today||S.today||days[days.length-1][0],d0=R.reduce(function(m,c){return c.sent<m?c.sent:m},today),T0=Date.parse(d0),T1=Date.parse(today)+864e5,span=(T1-T0)/864e5;
+ var age=function(c){return Math.max(0,Math.round((Date.parse(today)-Date.parse(c.sent))/864e5))},wait=function(c){return c.st==="Отправлено"||c.st==="Просмотрено"};
+ var BANDS=[["Ждут ответа больше недели",function(c){return wait(c)&&age(c)>=7}],["Ждут ответа меньше недели",function(c){return wait(c)&&age(c)<7}],["Идут переговоры",openNeg],["Отказ",function(c){return c.st==="Отказ"}]];
+ var VW=CW("#tl"),M=VW<520,LW=M?0:260,k=1,u=12*k,g=3*k,RH=M?58:40,VH=BANDS.length*RH+2,o='<svg viewBox="0 0 '+VW+' '+VH+'" role="img" aria-label="Ответы работодателей" style="display:block;width:100%;height:auto">';
+ BANDS.forEach(function(b,j){var y=j*RH,L=R.filter(b[1]).sort(byFunnel);
+  o+='<line x1="0" x2="'+VW+'" y1="'+y+'" y2="'+y+'" stroke="var(--rule)"/>'+svgT(0,M?y+20:y+RH/2+5,b[0],{s:13,w:500,c:"var(--ink)"});
+  L.forEach(function(c,i){o+='<rect class="tlr" data-u="'+esc(c.u)+'" x="'+(LW+i*(u+g))+'" y="'+(M?y+32:y+(RH-u)/2)+'" width="'+u+'" height="'+u+'" style="fill:'+scol(c.st)+'"/>'});
+  o+=svgT(VW,M?y+20:y+RH/2+5,L.length,{a:"end",s:14,w:600,c:"var(--ink)"})});
+ 
+ $("#tl").innerHTML=o+'</svg>';
+ var used={};R.forEach(function(c){used[sti(c.st)]=1});$("#tlKey").innerHTML=ST.map(function(s,i){return (used[i]||(i>=1&&i<=6))?'<span><i style="background:'+s[2]+'"></i>'+s[1]+'</span>':""}).join("");
+ var no=R.filter(function(c){return c.st==="Отправлено"||c.st==="Просмотрено"}),ol=no.filter(function(c){return (Date.parse(today)-Date.parse(c.sent))/864e5>=7}).length;
+ $("#h7").textContent=pc(no.length,R.length)+" откликов пока без ответа"+(ol?", "+ol+" — дольше недели":"");
+ function med(a){a=a.filter(function(v){return v!=null&&v>=0}).sort(function(x,y){return x-y});if(!a.length)return null;var m=a.length>>1;return a.length%2?a[m]:(a[m-1]+a[m])/2}
+ function dd(a,b){return a&&b?(Date.parse(b)-Date.parse(a))/864e5:null}
+ var m1=med(CARDS.map(function(c){return dd(c.pub,c.found)})),m2=med(R.map(function(c){return dd(c.found,c.sent)})),rej=R.filter(function(c){return c.st==="Отказ"}).length,hr=R.filter(function(c){return lvl(c)>=2&&c.st!=="Отказ"}).length;
+ var rejEarly=R.filter(function(c){return c.st==="Отказ"&&lvl(c)<=1}).length;
+ $("#l7").textContent=(m1!=null&&m2!=null?"Вакансия попадает в систему через "+dec(m1)+" "+plural(Math.round(m1),"день","дня","дней")+" после публикации, отклик уходит "+(m2<1?"в тот же день":"через "+dec(m2)+" "+plural(Math.round(m2),"день","дня","дней"))+". ":"")+(rej&&rejEarly===rej?"Все "+rej+" "+plural(rej,"отказ","отказа","отказов")+" пришли сразу после просмотра резюме, ни одного после разговора: решает первое впечатление от резюме и письма. ":rej?rejEarly+" из "+rej+" отказов пришли сразу после просмотра резюме. ":"")+(hr?hr+" "+plural(hr,"отклик дошёл","отклика дошли","откликов дошли")+" до разговора и дальше.":"");
+
+ $("#tl").addEventListener("mouseover",function(e){var g=e.target.closest(".tlr");if(g){var c=BYU[g.dataset.u];if(c)showTip(e,cardTip(c)+"<span>отклик "+fd(c.sent)+", прошло "+Math.round((Date.parse(today)-Date.parse(c.sent))/864e5)+" дн.</span>")}});
+ $("#tl").addEventListener("mousemove",function(e){if(e.target.closest(".tlr"))showTip(e,tip.innerHTML)});
+ $("#tl").addEventListener("mouseout",function(e){if(e.target.closest(".tlr"))hideTip()});
+ $("#tl").addEventListener("click",function(e){var g=e.target.closest(".tlr");if(g)0});
+}
+drawTL();
+/* ================= СКОРОСТЬ: три даты (публикация, находка, решение/отклик) ================= */
+var spMode=0;
+function drawSP(){
+ var C=CARDS.filter(function(c){return c.found});
+ function dd(a,b){return a&&b?Math.round((Date.parse(b)-Date.parse(a))/864e5):null}
+ var MODES=[
+  {v:function(c){var x=dd(c.pub,c.found);return x==null?null:Math.max(0,x)},none:"Дата неизвестна",noneM:"Нет даты"},
+  {v:function(c){var e=c.sent||c.close;return e?Math.max(0,dd(c.found,e)):null},none:"Решения нет",noneM:"Нет решения"},
+  {v:function(c){return c.sent?Math.max(0,dd(c.found,c.sent)):null},none:"Без отклика",noneM:"Без отклика"}];
+ var BK=[[0,0,"0 дней"],[1,1,"1 день"],[2,2,"2 дня"],[3,6,"3–6"],[7,13,"7–13"],[14,1e9,"14+"]];
+ function bucket(x){if(x==null)return BK.length;for(var i=0;i<BK.length;i++)if(x>=BK[i][0]&&x<=BK[i][1])return i}
+ /* строки — недели находки (с понедельника) */
+ function mon(s){var d=new Date(s+"T00:00:00Z"),w=(d.getUTCDay()+6)%7;d.setUTCDate(d.getUTCDate()-w);return d.toISOString().slice(0,10)}
+ var WK={};C.forEach(function(c){var k=mon(c.found);(WK[k]=WK[k]||[]).push(c)});var wk=Object.keys(WK).sort();
+ var MS=["янв.","февр.","марта","апр.","мая","июня","июля","авг.","сент.","окт.","нояб.","дек."];
+ function iso(k){var d=new Date(k+"T00:00:00Z");d.setUTCDate(d.getUTCDate()+3);var y0=new Date(Date.UTC(d.getUTCFullYear(),0,4));return 1+Math.round(((d-y0)/864e5-3+((y0.getUTCDay()+6)%7))/7)}
+ function wl(k){var a=new Date(k+"T00:00:00Z"),b=new Date(a);b.setUTCDate(b.getUTCDate()+6);return a.getUTCDate()+"–"+b.getUTCDate()+" "+MS[b.getUTCMonth()]}
+ var VW=CW("#sp"),M=VW<520,u=12,g=3,LW=M?0:150,NC=BK.length+1,cw=(VW-LW)/(BK.length+2),per=Math.max(1,Math.floor((cw-10+g)/(u+g))),perN=Math.max(1,Math.floor((2*cw-10+g)/(u+g)));
+ /* последний столбец («нет даты/решения/отклика») вдвое шире: он самый населённый */
+ function pr(b){return b===BK.length?perN:per}
+ if(M){/* телефон: внутри недели столбцы становятся строками, квадраты идут вправо */
+  var BL=92,pm=Math.max(1,Math.floor((VW-BL+g)/(u+g))),RH=function(n){return Math.max(1,Math.ceil(n/pm))*(u+g)+8};
+  var hs=wk.map(function(k){return BK.concat([0]).map(function(_,b){var mx=0;MODES.forEach(function(m){var n=WK[k].filter(function(c){return bucket(m.v(c))===b}).length;mx=Math.max(mx,n)});return RH(mx)})});
+  var VH=wk.reduce(function(a,k,j){return a+34+hs[j].reduce(function(x,y){return x+y},0)+14},0),md=MODES[spMode],y=0;
+  o='<svg viewBox="0 0 '+VW+' '+VH+'" role="img" aria-label="Скорость" style="display:block;width:100%;height:auto">';
+  wk.forEach(function(k,j){o+='<line x1="0" x2="'+VW+'" y1="'+y+'" y2="'+y+'" stroke="var(--rule)"/>'+svgT(0,y+20,"Неделя "+iso(k),{s:13,w:500,c:"var(--ink)"})+svgT(VW,y+20,wl(k),{a:"end",m:1,c:"var(--ink3)"});y+=34;
+   var cells=[];WK[k].forEach(function(c){var b=bucket(md.v(c));(cells[b]=cells[b]||[]).push(c)});
+   for(var b=0;b<NC;b++){o+=svgT(0,y+11,b===BK.length?md.noneM:BK[b][2],{m:1,c:"var(--ink3)"});
+    (cells[b]||[]).sort(function(p,q){return byFunnel(p,q)}).forEach(function(c,i){o+='<rect class="spr" data-u="'+esc(c.u)+'" x="'+(BL+(i%pm)*(u+g))+'" y="'+(y+1+Math.floor(i/pm)*(u+g))+'" width="'+u+'" height="'+u+'" style="fill:'+scol(c.st)+'"/>'});
+    y+=hs[j][b]}y+=14});
+ }else{
+ /* высота строки — по самой высокой клетке во всех трёх режимах, чтобы переключение ничего не сдвигало */
+ var rows=wk.map(function(k){var mx=1;MODES.forEach(function(m){var n=[];WK[k].forEach(function(c){var b=bucket(m.v(c));n[b]=(n[b]||0)+1});n.forEach(function(v,b){if(v)mx=Math.max(mx,Math.ceil(v/pr(b)))})});return mx});
+ var HD=26,TOP=M?22:8,o="",y=HD,md=MODES[spMode];
+ var tot=rows.reduce(function(a,r){return a+TOP+r*(u+g)+18},0),VH=HD+tot;
+ o='<svg viewBox="0 0 '+VW+' '+VH+'" role="img" aria-label="Скорость" style="display:block;width:100%;height:auto">';
+ BK.concat([[0,0,md.none]]).forEach(function(b,i){o+=svgT(LW+i*cw,14,b[2],{m:1,c:"var(--ink3)"})});
+ wk.forEach(function(k,j){var L=WK[k],H=TOP+rows[j]*(u+g)+18,cells=[];
+  L.forEach(function(c){var b=bucket(md.v(c));(cells[b]=cells[b]||[]).push(c)});
+  o+='<line x1="0" x2="'+VW+'" y1="'+y+'" y2="'+y+'" stroke="var(--rule)"/>';
+  o+=svgT(0,y+(M?16:22),"Неделя "+iso(k),{s:13,w:500,c:"var(--ink)"})+(M?"":svgT(0,y+40,wl(k),{m:1,c:"var(--ink3)"}));
+  if(M)o+=svgT(VW,y+16,wl(k),{a:"end",m:1,c:"var(--ink3)"});
+  for(var b=0;b<NC;b++){var A=(cells[b]||[]).sort(function(p,q){return byFunnel(p,q)}),x0=LW+b*cw;
+   A.forEach(function(c,i){var P=pr(b),cx=x0+(i%P)*(u+g),cy=y+TOP+10+Math.floor(i/P)*(u+g);
+    o+='<rect class="spr" data-u="'+esc(c.u)+'" x="'+cx+'" y="'+cy+'" width="'+u+'" height="'+u+'" style="fill:'+scol(c.st)+'"/>'})}
+  y+=H});
+ }
+ $("#sp").innerHTML=o+'</svg>';
+ var used={};C.forEach(function(c){used[sti(c.st)]=1});
+ $("#spKey").innerHTML=ST.map(function(s,i){return (used[i]||(i>=1&&i<=6))?'<span><i style="background:'+s[2]+'"></i>'+s[1]+'</span>':""}).join("");
+ /* текст: доля найденных в первые сутки — последняя неделя против первой */
+ function fast(L){var a=L.filter(function(c){return c.pub}),f=a.filter(function(c){var x=dd(c.pub,c.found);return x!=null&&x<=1});return [f.length,a.length]}
+ var last=wk[wk.length-1],first=wk[0],fl=fast(WK[last]),ff=fast(WK[first]);
+ var dec_=C.filter(function(c){return c.sent||c.close}),same=dec_.filter(function(c){return dd(c.found,c.sent||c.close)<=1}).length;
+ var ap=C.filter(function(c){return c.sent}),apS=ap.filter(function(c){return dd(c.found,c.sent)<=0}).length;
+ var all=[].concat.apply([],wk.map(function(k){return WK[k]})),fa=fast(all);
+ var up=fl[0]/Math.max(1,fl[1])>ff[0]/Math.max(1,ff[1])+.1;
+ $("#hSP").textContent=up?"В первые сутки после публикации находится уже "+pc(fl[0],fl[1])+" вакансий":pc(fa[0],fa[1])+" вакансий найдено в первые сутки после публикации";
+ $("#lSP").textContent=(up?"В начале поиска было "+pc(ff[0],ff[1])+": система разбирала накопленные старые вакансии из сохранённых поисков. ":"")+"Решение по отобранной вакансии в "+pc(same,dec_.length)+" случаев принимается в день находки или на следующий, а "+apS+" "+plural(apS,"отклик","отклика","откликов")+" из "+ap.length+" ушли в тот же день.";
+}
+drawSP();
+$("#spSeg").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;spMode=+b.dataset.m;[].forEach.call(this.children,function(x){x.setAttribute("aria-pressed",x===b)});drawSP()});
+$("#sp").addEventListener("mouseover",function(e){var g=e.target.closest(".spr");if(g){var c=BYU[g.dataset.u];if(c)showTip(e,cardTip(c)+"<span>"+(c.pub?"опубликована "+fd(c.pub)+" · ":"")+"найдена "+fd(c.found)+(c.sent?" · отклик "+fd(c.sent):c.close?" · мимо "+fd(c.close):"")+"</span>")}});
+$("#sp").addEventListener("mousemove",function(e){if(e.target.closest(".spr"))showTip(e,tip.innerHTML)});
+$("#sp").addEventListener("mouseout",function(e){if(e.target.closest(".spr"))hideTip()});
+addEventListener("resize",function(){clearTimeout(window.__spT);window.__spT=setTimeout(drawSP,150)});
+
+
+/* ================= 08 ДЕНЬГИ ================= */
+var mnKey="p";
+var MN=CARDS.filter(function(c){return (c.hi||c.lo)}).map(function(c){c.y=c.hi||c.lo;return c});
+function drawMN(){
+ var P=MN.filter(function(c){return c[mnKey]!=null}),ys=2000,b0=Math.floor(Math.min.apply(null,P.map(function(c){return c.y}))/ys),b1=Math.floor(Math.max.apply(null,P.map(function(c){return c.y}))/ys),nb=b1-b0+1;
+ var VW=CW("#mn"),L=74,RC=56,GW=VW-L-RC,cw=GW/5,k=1,u=12*k,g=3*k,per=Math.floor((cw-14)/(u+g)),cells={};
+ P.forEach(function(c){var x=Math.max(1,Math.min(5,Math.round(c[mnKey]))),b=Math.floor(c.y/ys);(cells[x+"_"+b]=cells[x+"_"+b]||[]).push(c)});
+ var mxc=Math.max.apply(null,Object.keys(cells).map(function(k){return cells[k].length})),rh=Math.max(30,Math.ceil(mxc/per)*(u+g)+14),T=22,GH=rh*nb,VH=T+GH+44;
+ function Yb(b){return T+(b1-b)*rh}
+ var o='<svg viewBox="0 0 '+VW+' '+VH+'" role="img" aria-label="Деньги" style="display:block;width:100%;height:auto">';
+ o+=svgT(0,12,"$ В МЕСЯЦ",{m:1,s:10,c:"var(--ink3)"})+svgT(VW,12,"ВАКАНСИЙ",{m:1,s:10,a:"end",c:"var(--ink3)"});
+ for(var b=b0;b<=b1;b++){var y=Yb(b),n=0;for(var x=1;x<=5;x++)n+=(cells[x+"_"+b]||[]).length;
+  o+=svgT(L-12,y+rh/2+4,(b*2)+"–"+(b*2+2)+" тыс.",{a:"end",m:1,s:10.5,c:"var(--ink3)"})+svgT(VW,y+rh/2+4,n||"",{a:"end",s:12.5,w:600,c:"var(--ink)"})}
+  for(var b=b0;b<=b1+1;b++)o+='<line x1="'+L+'" x2="'+(L+GW)+'" y1="'+Yb(b-1)+'" y2="'+Yb(b-1)+'" stroke="var(--rule)"/>';
+ Object.keys(cells).forEach(function(k){var xb=k.split("_"),x0=L+(+xb[0]-1)*cw+7,y0=Yb(+xb[1])+7;cells[k].sort(byFunnel).forEach(function(c,i){o+='<rect class="mu" data-u="'+esc(c.u)+'" x="'+(x0+(i%per)*(u+g))+'" y="'+(y0+Math.floor(i/per)*(u+g))+'" width="'+u+'" height="'+u+'" style="fill:'+scol(c.st)+'"/>'})});
+ var sy=P.map(function(c){return c.y}).sort(function(a,b){return a-b}),md=sy.length%2?sy[(sy.length-1)/2]:(sy[sy.length/2-1]+sy[sy.length/2])/2,ymd=Yb(b0-1)-(md-b0*ys)/ys*rh;
+ var mob9=VW<600,c9=document.querySelector("#mn").closest("figure").querySelector(".cap p");if(c9){if(!c9.dataset.b)c9.dataset.b=c9.textContent;c9.textContent=c9.dataset.b+(mob9?" Медиана верха вилки — "+nf(md)+"\u00a0$.":"")}
+ if(!mob9)o+='<line x1="'+L+'" x2="'+(L+GW)+'" y1="'+ymd+'" y2="'+ymd+'" stroke="var(--ink)"/>'+svgT(L+GW-4,ymd-5,"МЕДИАНА "+nf(md)+" $",{a:"end",m:1,s:10,c:"var(--ink)"});
+ for(var q=1;q<=5;q++)o+=svgT(L+(q-1)*cw+7,T+GH+16,q,{m:1,s:11,c:"var(--ink3)"});
+ o+=svgT(L+7,T+GH+36,mnKey==="p"?"Масштаб роли →":"Размер компании →",{s:12,c:"var(--ink2)"});
+ $("#mn").innerHTML=o+'</svg>';
+ var used={};P.forEach(function(c){used[sti(c.st)]=1});$("#mnKey").innerHTML=ST.map(function(s,i){return (used[i]||(i>=1&&i<=6))?'<span><i style="background:'+s[2]+'"></i>'+s[1]+'</span>':""}).join("");
+ function medOf(a){a=a.map(function(c){return c.y}).sort(function(x,y){return x-y});if(!a.length)return null;var m=a.length>>1;return a.length%2?a[m]:(a[m-1]+a[m])/2}
+ var hiG=medOf(P.filter(function(c){return c[mnKey]>=4})),loG=medOf(P.filter(function(c){return c[mnKey]<=3})),nm=mnKey==="p"?["Широкие роли","узкие"]:["Крупные компании","небольшие"],ap=medOf(P.filter(function(c){return isAp(c)})),mm=medOf(P.filter(function(c){return c.st==="Мимо"}));
+ $("#l8").textContent=(hiG&&loG?(Math.abs(hiG-loG)<800?nm[0]+" стоят почти столько же, сколько "+nm[1]+": "+nf(hiG)+" $ против "+nf(loG)+" $. За масштаб рынок почти не доплачивает.":nm[0]+" оплачиваются заметно лучше: "+nf(hiG)+" $ против "+nf(loG)+" $.")+" ":"")+(ap&&mm?(ap>mm+300?"Отклик чаще получают вакансии с более высокой вилкой — "+nf(ap)+" $ против "+nf(mm)+" $ у «мимо», так что деньги в решениях участвуют, хоть и не на первом месте.":"Вилка у вакансий с откликом и у «мимо» почти одинаковая — деньги решение не определяют."):"")+" Зарплата указана только в "+P.length+" из "+CARDS.length+" вакансий, выводы предварительные.";
+ return [hiG,loG,md]}
+function headMN(r){var hiG=r[0],loG=r[1],md=r[2],nm=mnKey==="p"?["Широкие роли","узкие","масштаба роли"]:["Крупные компании","небольшие","размера компании"];
+ $("#h8").textContent=hiG&&loG&&Math.abs(hiG-loG)/loG>=.15?(hiG>loG?nm[0]+" платят больше: "+nf(hiG)+"\u00a0$ против "+nf(loG)+"\u00a0$":nm[0]+" платят меньше: "+nf(hiG)+"\u00a0$ против "+nf(loG)+"\u00a0$"):"Медиана вилки — "+nf(md)+" $, от "+nm[2]+" почти не зависит"}
+headMN(drawMN());
+function lockMN(){var E=[$("#h8"),$("#l8"),$("#mn")],H=[0,0,0],k0=mnKey;E.forEach(function(e){e.style.minHeight=""});["p","k"].forEach(function(k){mnKey=k;headMN(drawMN());window.TYP&&TYP($("#s8"));E.forEach(function(e,i){H[i]=Math.max(H[i],Math.ceil(e.getBoundingClientRect().height))})});E.forEach(function(e,i){e.style.minHeight=H[i]+"px"});mnKey=k0;headMN(drawMN())}
+lockMN();if(document.fonts)document.fonts.ready.then(lockMN);addEventListener("resize",lockMN);
+$("#mnSeg").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;mnKey=b.dataset.m;[].forEach.call(this.children,function(x){x.setAttribute("aria-pressed",x===b)});headMN(drawMN())});
+$("#mn").addEventListener("mouseover",function(e){var u=e.target.closest(".mu");if(u){var c=BYU[u.dataset.u];if(c)showTip(e,cardTip(c)+"<span>"+nf(c.y)+" $ в месяц</span>")}});
+$("#mn").addEventListener("mousemove",function(e){if(e.target.closest(".mu"))showTip(e,tip.innerHTML)});
+$("#mn").addEventListener("mouseout",function(e){if(e.target.closest(".mu"))hideTip()});
+$("#mn").addEventListener("click",function(e){var u=e.target.closest(".mu");if(u)0});
+
+/* ================= 09 КАК РАБОТАЕТ ОТБОР ================= */
+var stSrc="Все";
+function lc1(x){return /^(Росси|Турци|Европ|Кипр)/.test(x)?x:x.charAt(0).toLowerCase()+x.slice(1)}
+var SB={};(D.stopBy||[]).forEach(function(x){SB[x[0]]=x[1]});
+var stKeys=["Все"].concat(MAINSRC.filter(function(k){return SB[k]}));
+$("#stSeg").innerHTML=stKeys.map(function(k,i){return '<button type="button" aria-pressed="'+(i===0)+'" data-k="'+esc(k)+'">'+esc(k)+'</button>'}).join("");
+function drawST(){
+ var L=stSrc==="Все"?(D.stops||[]):SB[stSrc]||[],tot=L.reduce(function(t,x){return t+x[1]},0),mx=Math.max.apply(null,L.map(function(x){return x[1]}).concat([1]));
+ $("#stops").innerHTML='<div class="bars">'+L.map(function(x,i){return '<div class="br"><span>'+esc(x[0])+'</span><div><i style="width:'+(x[1]/mx*100)+'%;background:'+(i===0?"var(--ink)":"var(--drop)")+'"></i></div><b>'+x[1]+'</b><small>'+pc(x[1],tot)+'</small></div>'}).join("")+'</div>';
+ var t=L[0];$("#h9").textContent=t?(stSrc==="Все"?C0(share(t[1],tot))+" отсева ИИ — «"+lc1(t[0])+"»":stSrc+": "+pc(t[1],tot)+" отсева — «"+lc1(t[0])+"»"):"Отсев ИИ";var EXPL={"Не руководящая роль":"исполнительская роль под громкой должностью","Россия офлайн":"офисная работа в России","Не удалёнка":"офисная работа за рубежом","Зарплата ниже $2500":"вилка ниже $2 500","Нет обязательного опыта":"обязательный опыт в чужой отрасли"};$("#l9").textContent=t?(stSrc==="Все"?"ИИ отсеял "+tot+" "+plural(tot,"вакансию","вакансии","вакансий")+". Чаще всего это "+(EXPL[t[0]]||"«"+lc1(t[0])+"»")+": "+pc(t[1],tot)+" отсева.":"Главная причина отсева на "+stSrc+": "+(EXPL[t[0]]||"«"+lc1(t[0])+"»")+", это "+pc(t[1],tot)+".")+(L[1]?" Следом «"+lc1(L[1][0])+"», "+pc(L[1][1],tot)+".":""):"";
+}
+$("#stSeg").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;stSrc=b.dataset.k;[].forEach.call(this.children,function(x){x.setAttribute("aria-pressed",x===b)});drawST()});
+function lockST(){var el=$("#stops"),m=0,k0=stSrc,E=[$("#h9"),$("#l9")],H=[0,0];el.style.minHeight="";E.forEach(function(e){e.style.minHeight=""});stKeys.forEach(function(k){stSrc=k;drawST();window.TYP&&TYP($("#s9"));m=Math.max(m,Math.ceil(el.getBoundingClientRect().height));E.forEach(function(e,i){H[i]=Math.max(H[i],Math.ceil(e.getBoundingClientRect().height))})});el.style.minHeight=m+"px";E.forEach(function(e,i){e.style.minHeight=H[i]+"px"});stSrc=k0;drawST()}
+lockST();if(document.fonts)document.fonts.ready.then(lockST);
+(function(){
+ var L=D.stops||[],tot=L.reduce(function(t,x){return t+x[1]},0),t=L[0];
+ var SRC_N=10;
+ var n=(D.chan&&D.chan.n)||{},T=((D.chan&&D.chan.list)||[]).filter(function(x){return x[2]>0}).map(function(x){return [String(x[0]).replace(/\[([^\]]*)\]\([^)]*\)/g,"$1").replace(/\s+\[[^\]]*\]$/,"").trim(),x[3],x[2],x[1]]}).sort(function(a,b){return b[1]-a[1]||b[1]/b[2]-a[1]/a[2]||b[2]-a[2]});
+ var tp=T.slice().sort(function(a,b){return b[1]-a[1]})[0];var sA=T.reduce(function(t,x){return t+x[1]},0),t2=T[1];var tg=T.filter(function(x){return /Telegram/.test(x[3]||"")}),tgF=tg.reduce(function(t,x){return t+x[2]},0),tgS=tg.reduce(function(t,x){return t+x[1]},0),prec=T.filter(function(x){return x!==tp&&x[2]>=5&&x[1]/x[2]>tp[1]/tp[2]}).sort(function(a,b){return b[1]/b[2]-a[1]/a[2]}).slice(0,2);
+ $("#h10").textContent=tp&&tp[1]/sA>=.6?"Поиск держится на "+tp[0]+": "+share(tp[1],sA)+" отобранного":"Каналы и сайты";
+ $("#l9b").textContent=(tp?"Если "+tp[0]+" ограничит доступ или изменит выдачу, поиск потеряет большую часть потока. ":"")+(prec.length?"Маленькие сайты точнее: подходит "+prec.map(function(x){return pc(x[1],x[2])+" найденного на "+x[0]}).join(" и ")+" против "+pc(tp[1],tp[2])+" у "+tp[0]+". ":"")+(tgF?(tgS/tgF<tp[1]/tp[2]*.7?"Telegram-каналы дают в основном шум: из "+tgF+" найденных там подошли "+tgS+". ":"Telegram-каналы по точности близки к "+tp[0]+" ("+pc(tgS,tgF)+"), но каждый приносит единицы вакансий. "):"")+"Из "+((n.act||0)+(n.trial||0)+(n.off||0))+" проверенных источников постоянными стали "+(n.act||0)+".";
+ $("#srcs").innerHTML='<div class="kpi2 k4"><div><b>'+(n.act||0)+'</b><span>активных</span></div><div><b>'+(n.trial||0)+'</b><span>на пробе</span></div><div><b>'+(n.cand||0)+'</b><span>кандидатов</span></div><div><b>'+(n.off||0)+'</b><span>отключено</span></div></div><table class="scale st"><thead><tr><th>Канал или сайт</th><th>Тип</th><th>Найдено</th><th>Отобрано</th><th>Доля</th></tr></thead><tbody>'+T.map(function(x,i){return '<tr'+(i>=SRC_N&&!window.__SRCALL?' class="more" hidden':(i>=SRC_N?' class="more"':''))+'><td>'+esc(x[0])+'</td><td>'+esc(x[3]||"")+'</td><td>'+(x[2]||"—")+'</td><td>'+x[1]+'</td><td>'+(x[2]?pc(x[1],x[2]):'')+'</td></tr>'}).join("")+'</tbody></table>'+(T.length>SRC_N?'<button type="button" class="srcmore" id="srcMore" aria-expanded="'+(!!window.__SRCALL)+'">'+(window.__SRCALL?"Свернуть":"Показать все "+T.length)+'</button>':'');
+ var sm=$("#srcMore");if(sm)sm.addEventListener("click",function(){window.__SRCALL=!window.__SRCALL;[].forEach.call(document.querySelectorAll("#srcs tr.more"),function(r){r.hidden=!window.__SRCALL});sm.setAttribute("aria-expanded",!!window.__SRCALL);sm.textContent=window.__SRCALL?"Свернуть":"Показать все "+T.length});
+})();
+/* подписи разделов в тёмной полосе */
+[].forEach.call(document.querySelectorAll(".band nav a"),function(a){var s=document.querySelector(a.getAttribute("href")+" .eyebrow");if(!s)return;var t=s.textContent.split("—").slice(1).join("—").trim();if(t){a.setAttribute("data-t",t);a.setAttribute("aria-label",t)}});
+
+/* перерисовка квадратов при смене ширины окна */
+(function(){var lw=innerWidth,t;addEventListener("resize",function(){clearTimeout(t);t=setTimeout(function(){if(Math.abs(innerWidth-lw)<8)return;lw=innerWidth;drawTL();drawWK();headMN(drawMN());if(typeof drawM1==="function"&&!mview)drawM1()},150)})})();
+/* типографика: неразрывные пробелы после коротких слов, перед тире и после чисел */
+(function(){
+ var SH=/(^|[\s(«„"\u00A0])(в|во|на|с|со|к|ко|о|об|обо|и|а|но|не|ни|по|за|из|изо|до|от|ото|у|я|для|при|без|под|над|про|что|как|или|их|его|её|это|все|уже|ещё|там|тех|так|же|ли|бы|— )\s/gi;
+ function ty(t){var o=t;t=t.replace(/ (—|–)(?=\s)/g,"\u00A0$1");for(var i=0;i<2;i++)t=t.replace(SH,function(m,a,w){return a+w+"\u00A0"});t=t.replace(/(\d) (?=[\d$%₽]|тыс|млн|дн|дня|дней|из\b|вакан|откл|отобр|найд|реш|канал|сайт|площ|раз|неде|ист)/g,"$1\u00A0");return t===o?null:t}
+ var SEL="h1,h2,h3,p,li,figcaption,.zd,.h";
+ function run(root){[].forEach.call((root.matches&&root.matches(SEL)?[root]:[]).concat([].slice.call(root.querySelectorAll?root.querySelectorAll(SEL):[])),function(el){if(el.closest("svg"))return;var w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT),n;while((n=w.nextNode())){var r=ty(n.nodeValue);if(r!==null)n.nodeValue=r}})}
+ window.TYP=run;run(document.body);
+ var busy=false;new MutationObserver(function(ms){if(busy)return;busy=true;ms.forEach(function(m){var t=m.target.nodeType===3?m.target.parentElement:m.target;if(t&&t.closest&&!t.closest("svg")){var e=t.closest(SEL)||t;run(e)}});busy=false}).observe(document.body,{childList:true,subtree:true,characterData:true});
+})();
+
+/* после типографики заново фиксируем высоты текстов при переключениях */
+[lockL3,lockMN,lockST].forEach(function(f){f()});if(document.fonts)document.fonts.ready.then(function(){[lockL3,lockMN,lockST].forEach(function(f){f()})});
+
+document.fonts&&document.fonts.ready.then(function(){drawFlow();lockStack()});
+
+/* ---------- полоса разделов ---------- */
+var secs=[].slice.call(document.querySelectorAll("section.sp")),T=["Путь вакансий","Каждая вакансия","Мои решения","Динамика по неделям","Последние десять дней","Почему «мимо»","Ответы работодателей","Скорость","Деньги","Как работает отбор","Каналы и сайты","Сайт"];
+function onScroll(){var cur=-1;secs.forEach(function(s,i){if(s.getBoundingClientRect().top<innerHeight*.4)cur=i});
+ [].forEach.call(document.querySelectorAll("#pager a"),function(a,i){a.classList.toggle("on",i===cur)})}
+addEventListener("scroll",onScroll,{passive:true});onScroll();
+window.SITE_DRAW&&window.SITE_DRAW();
+};
+window.__RENDER();
+window.JOURNAL_RERENDER=function(){var y=scrollY,sc=[].slice.call(document.body.querySelectorAll("script"));document.body.innerHTML=window.__TPL;sc.forEach(function(x){document.body.appendChild(x)});window.__RENDER();scrollTo(0,y)};
+</script>
+<script src="notionopen.js"></script>
+<script src="reveal.js"></script>
+<script src="texts.js"></script>
+</body>
+</html>

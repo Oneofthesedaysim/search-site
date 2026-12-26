@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CMO / Head of Marketing · Поиск в цифрах</title>
+<link rel="icon" href="thumb.png">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta property="og:type" content="website"><meta property="og:title" content="CMO / Head of Marketing · Поиск в цифрах">
+<meta property="og:description" content="Закрытая страница с журналом поиска работы. Вход по паролю.">
+<meta property="og:url" content="https://search.alexeypopkov.com/"><meta property="og:image" content="https://search.alexeypopkov.com/thumb.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://search.alexeypopkov.com/thumb.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;430;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style id="gst">
+html,body{margin:0;background:#f1f1ef;color:#141414;font-family:Geist,system-ui,sans-serif}
+#gate{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;box-sizing:border-box}
+#gate .in{width:100%;max-width:420px}
+#gate .k{font:500 15px "Geist Mono",monospace;letter-spacing:.04em;text-transform:uppercase;color:#7a7a76;margin:0 0 10px}
+#gate h1{font:430 34px/1.1 Geist,sans-serif;letter-spacing:-.035em;margin:0 0 28px}
+#gate form{display:flex;gap:8px;border-top:1px solid #141414;padding-top:20px}
+#gate input{flex:1;min-width:0;font:430 16px Geist,sans-serif;padding:11px 12px;border:1px solid #141414;background:#fff;border-radius:0;color:#141414}
+#gate button{font:500 14px Geist,sans-serif;padding:0 18px;background:#141414;color:#f1f1ef;border:0;cursor:pointer}
+#gate button:disabled{opacity:.5}
+#gate .e{font:400 13px Geist,sans-serif;color:#a8321f;margin:12px 0 0;min-height:18px}
+</style></head><body>
+<div id="gate"><div class="in"><p class="k">CMO / Head of Marketing</p><h1>Поиск в цифрах</h1>
+<form id="gf" autocomplete="off"><input id="gp" type="password" placeholder="Пароль" aria-label="Пароль" autocomplete="current-password"><button id="gb" type="submit">Войти</button></form>
+<p class="e" id="ge"></p></div></div>
+<script src="enc.js"></script>
+<script>
+(function(){
+var E=window.__ENC,LS="journalKey";
+function u8(b){var s=atob(b),a=new Uint8Array(s.length);for(var i=0;i<s.length;i++)a[i]=s.charCodeAt(i);return a}
+function b64(a){var s="";a=new Uint8Array(a);for(var i=0;i<a.length;i++)s+=String.fromCharCode(a[i]);return btoa(s)}
+function dec(key){return crypto.subtle.decrypt({name:"AES-GCM",iv:u8(E.i)},key,u8(E.c)).then(function(p){return new TextDecoder().decode(p)})}
+function imp(raw){return crypto.subtle.importKey("raw",raw,"AES-GCM",true,["decrypt"])}
+function derive(pw){return crypto.subtle.importKey("raw",new TextEncoder().encode(pw),"PBKDF2",false,["deriveKey"]).then(function(m){return crypto.subtle.deriveKey({name:"PBKDF2",salt:u8(E.s),iterations:E.n,hash:"SHA-256"},m,{name:"AES-GCM",length:256},true,["decrypt"])})}
+function run(code){var s=document.createElement("script");s.textContent=code;document.head.appendChild(s);s.remove()}
+function open(txt){
+  run(txt);
+  return fetch("app.html").then(function(r){return r.text()}).then(function(h){
+    var d=new DOMParser().parseFromString(h,"text/html");
+    document.getElementById("gst").remove();document.body.innerHTML="";
+    [].forEach.call(d.head.children,function(n){if(n.tagName!=="SCRIPT"&&n.tagName!=="TITLE"&&n.tagName!=="META")document.head.appendChild(document.importNode(n,true))});
+    var sc=[].slice.call(d.body.querySelectorAll("script"));sc.forEach(function(x){x.remove()});
+    document.body.className=d.body.className;
+    [].slice.call(d.body.childNodes).forEach(function(n){document.body.appendChild(document.importNode(n,true))});
+    return sc.reduce(function(p,x){return p.then(function(){return new Promise(function(res){var n=document.createElement("script");if(x.src){n.src=x.getAttribute("src");n.onload=n.onerror=res;n.async=false;document.body.appendChild(n)}else{n.textContent=x.textContent;document.body.appendChild(n);res()}})})},Promise.resolve());
+  });
+}
+function fail(m){var e=document.getElementById("ge");if(e)e.textContent=m;var b=document.getElementById("gb");if(b)b.disabled=false}
+function tryKey(key,store){return dec(key).then(function(t){if(store)crypto.subtle.exportKey("raw",key).then(function(r){try{localStorage.setItem(LS,b64(r))}catch(e){}});return open(t)})}
+var saved=null;try{saved=localStorage.getItem(LS)}catch(e){}
+if(saved){document.getElementById("gate").style.visibility="hidden";imp(u8(saved)).then(function(k){return tryKey(k,false)}).catch(function(){try{localStorage.removeItem(LS)}catch(e){}var g=document.getElementById("gate");if(g)g.style.visibility=""})}
+document.getElementById("gf").addEventListener("submit",function(ev){ev.preventDefault();var pw=document.getElementById("gp").value;if(!pw)return;document.getElementById("gb").disabled=true;document.getElementById("ge").textContent="";
+  derive(pw.trim()).then(function(k){return tryKey(k,true)}).catch(function(){fail("Пароль не подошёл")})});
+})();
+</script></body></html>
